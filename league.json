@@ -1,1 +1,69 @@
-{}
+{
+  "schema": 1,
+  "updated": "2026-12-07T08:30:00Z",
+  "league": {
+    "name": "King of the F",
+    "week": 13,
+    "phase": "regular_season",
+    "regSeasonEndWeek": 14,
+    "playoffTeams": 6,
+    "pushFromWeek": 12
+  },
+  "me": { "teamId": "9", "name": "MFAM1503", "owner": "Gilbert" },
+  "forcePreset": null,
+  "matchup": {
+    "week": 13,
+    "status": "in_progress",
+    "me":  { "name": "MFAM1503",         "points": 150.24, "proj": 186.40, "winProb": 0.98, "left": 3 },
+    "opp": { "name": "Lemme see ur TDS", "points": 142.92, "proj": 179.89, "winProb": 0.02, "left": 0 }
+  },
+  "roster": [
+    { "slot": "QB",   "name": "Joe Burrow",       "team": "CIN", "points": 24.24, "status": "done" },
+    { "slot": "RB",   "name": "Bucky Irving",     "team": "TB",  "points": 20.80, "status": "done" },
+    { "slot": "RB",   "name": "Jonah Coleman",    "team": "DEN", "points": 16.30, "status": "done" },
+    { "slot": "WR",   "name": "CeeDee Lamb",      "team": "DAL", "points": 0,     "status": "yet" },
+    { "slot": "WR",   "name": "Christian Watson", "team": "GB",  "points": 35.30, "status": "done" },
+    { "slot": "TE",   "name": "Hunter Henry",     "team": "NE",  "points": 11.30, "status": "done" },
+    { "slot": "FLEX", "name": "James Cook III",   "team": "BUF", "points": 14.30, "status": "done" },
+    { "slot": "FLEX", "name": "Zach Charbonnet",  "team": "SEA", "points": 0,     "status": "yet" },
+    { "slot": "K",    "name": "Jason Myers",      "team": "SEA", "points": 0,     "status": "yet" },
+    { "slot": "DEF",  "name": "Packers",          "team": "GB",  "points": 28.00, "status": "done" }
+  ],
+  "bench": [
+    { "name": "Bryce Young",    "pos": "QB", "points": 46.20 },
+    { "name": "Ameer Abdullah", "pos": "RB", "points": 10.05 },
+    { "name": "Andrei Iosivas", "pos": "WR", "points": 7.50 },
+    { "name": "Sean Tucker",    "pos": "RB", "points": 4.40 },
+    { "name": "Braelon Allen",  "pos": "RB", "points": 0 }
+  ],
+  "injured": [
+    { "name": "Brock Bowers", "pos": "TE", "status": "O" }
+  ],
+  "standings": [
+    { "rank": 1,  "name": "MFAM1503",             "w": 10, "l": 2, "pf": 2464.62, "clinched": true },
+    { "rank": 2,  "name": "Reason_ACXV",          "w": 9,  "l": 3, "pf": 2217.47, "clinched": true },
+    { "rank": 3,  "name": "Lemme see ur TDS",     "w": 8,  "l": 4, "pf": 2062.95 },
+    { "rank": 4,  "name": "MakeFantsyGreatAgain", "w": 6,  "l": 6, "pf": 2137.24 },
+    { "rank": 5,  "name": "LOSTVASQUEZ",          "w": 6,  "l": 6, "pf": 2003.34 },
+    { "rank": 6,  "name": "ALL IN",               "w": 6,  "l": 6, "pf": 1985.73 },
+    { "rank": 7,  "name": "TaKing Ws",            "w": 6,  "l": 6, "pf": 1979.89 },
+    { "rank": 8,  "name": "THE TROOP",            "w": 5,  "l": 7, "pf": 1880.49 },
+    { "rank": 9,  "name": "JUST WIN BABY !!!",    "w": 4,  "l": 8, "pf": 2057.65 },
+    { "rank": 10, "name": "HUNCHO SQUAD!!",       "w": 4,  "l": 8, "pf": 1869.50 },
+    { "rank": 11, "name": "Papi Lou",             "w": 4,  "l": 8, "pf": 1820.12 },
+    { "rank": 12, "name": "FTOWN BOOMS",          "w": 4,  "l": 8, "pf": 1617.42 }
+  ],
+  "scoreboard": [
+    { "a": "TaKing Ws",         "ap": 122.06, "b": "HUNCHO SQUAD!!",       "bp": 107.45 },
+    { "a": "ALL IN",            "ap": 153.18, "b": "Papi Lou",             "bp": 273.08 },
+    { "a": "Lemme see ur TDS",  "ap": 142.92, "b": "MFAM1503",             "bp": 150.24 },
+    { "a": "FTOWN BOOMS",       "ap": 135.59, "b": "MakeFantsyGreatAgain", "bp": 199.12 },
+    { "a": "JUST WIN BABY !!!", "ap": 103.90, "b": "THE TROOP",            "bp": 185.71 },
+    { "a": "LOSTVASQUEZ",       "ap": 139.50, "b": "Reason_ACXV",          "bp": 116.50 }
+  ],
+  "next": null,
+  "events": [
+    "Watson hit the 40-yard TD bonus. 35.3 points, your top scorer.",
+    "Papi Lou dropped 273 this week. Highest score in the league."
+  ]
+}
