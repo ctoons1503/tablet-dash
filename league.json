@@ -15,7 +15,7 @@
     "week": 13,
     "status": "in_progress",
     "me":  { "name": "MFAM1503",         "points": 150.24, "proj": 186.40, "winProb": 0.98, "left": 3 },
-    "opp": { "name": "Lemme see ur TDS", "points": 142.92, "proj": 179.89, "winProb": 0.02, "left": 0 }
+    "opp": { "name": "Lemme see ur TDS", "points": 142.92, "proj": 179.89, "winProb": 0.02, "left": 0, "pending": [] }
   },
   "roster": [
     { "slot": "QB",   "name": "Joe Burrow",       "team": "CIN", "points": 24.24, "status": "done" },

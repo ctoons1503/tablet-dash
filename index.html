@@ -46,7 +46,7 @@ body{background-image:linear-gradient(#0a2633 1px,transparent 1px),linear-gradie
 .rw span:first-child{overflow:hidden;text-overflow:ellipsis}
 .rw.me{color:var(--c);background:rgba(79,216,255,.12);margin:0 calc(var(--u)*-.6);padding-left:calc(var(--u)*.6);padding-right:calc(var(--u)*.6)}
 .rw.cut{border-bottom:1px dashed var(--warn)}
-.rw.yet{color:var(--warn)}.rw.done .pts{color:var(--txt)}
+.rw.yet{color:var(--warn)}.rw.live{color:var(--good)}.rw.done .pts{color:var(--txt)}
 .pts{font-family:Orbitron;font-size:.85em}
 .flash{animation:fl 1.2s ease-out}@keyframes fl{0%{background:rgba(79,216,255,.45)}100%{background:transparent}}
 @media (orientation:portrait){.hero{grid-template-columns:1fr 1fr}.ringwrap{grid-column:1/3;grid-row:1}.grid{grid-template-columns:1fr}}
@@ -85,6 +85,8 @@ const DATA_URLS = [
   'https://raw.githubusercontent.com/ctoons1503/tablet-dash/main/league.json',
   './league.json'
 ];
+const NFL_URL = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard', NFL_MS = 120000;
+const ABBR_FIX = { WAS: 'WSH' };
 const POLL_MS = 90000, RING_MS = 4000, CLUTCH_RING_MS = 2600, STALE_MIN = 45;
 const qs = new URLSearchParams(location.search);
 if (qs.get('lite') === '1') document.body.classList.add('lite');
@@ -96,7 +98,7 @@ const f1 = n => (Math.round(n * 10) / 10).toFixed(1);
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
 const ord = n => n + (['th','st','nd','rd'][(n % 100 - 20) % 10] || ['th','st','nd','rd'][n % 100] || 'th');
 
-let D = null, manual = null, readouts = [], ri = 0, ringTimer = null, lines = [], li = 0, lastScores = {};
+let D = null, RAW = '', NFL = null, manual = null, readouts = [], ri = 0, ringTimer = null, lines = [], li = 0, lastScores = {};
 
 // ---- preset logic ----
 const PRESETS = ['gameday', 'clutch', 'scout', 'push'];
@@ -254,17 +256,39 @@ function apply() {
   if (restart) typeNext();
 }
 
+// ---- live NFL game status (ESPN public scoreboard) ----
+const nflState = t => NFL ? (NFL[ABBR_FIX[t] || t] || 'post') : null; // not on this week's slate = bye = done
+function liveAdjust() {
+  if (!D || !NFL) return;
+  const m = D.matchup;
+  (D.roster || []).forEach(r => { const s = nflState((r.team || '').toUpperCase()); if (s) r.status = s === 'post' ? 'done' : s === 'in' ? 'live' : 'yet'; });
+  m.me.left = (D.roster || []).filter(r => r.status !== 'done').length;
+  if (Array.isArray(m.opp.pending)) m.opp.left = m.opp.pending.filter(t => nflState(String(t).toUpperCase()) !== 'post').length;
+}
+async function loadNFL() {
+  try {
+    const j = await (await fetch(NFL_URL + '?t=' + Date.now(), { cache: 'no-store' })).json();
+    const st = {};
+    (j.events || []).forEach(ev => {
+      const state = ev.status?.type?.state;
+      (ev.competitions?.[0]?.competitors || []).forEach(c => { st[c.team.abbreviation.toUpperCase()] = state; });
+    });
+    const changed = JSON.stringify(st) !== JSON.stringify(NFL);
+    NFL = st;
+    if (changed && D) { D = JSON.parse(RAW); liveAdjust(); renderStatic(D); apply(); }
+  } catch (e) { /* offline or blocked: keep data-file statuses */ }
+}
+
 // ---- data ----
 async function load() {
   for (const u of DATA_URLS) {
     try {
       const r = await fetch(u + (u.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' });
       if (!r.ok) continue;
-      const d = await r.json();
+      const txt = await r.text(), d = JSON.parse(txt);
       if (!d.matchup || !d.standings) continue;
-      const changed = !D || JSON.stringify(d) !== JSON.stringify(D);
-      D = d;
-      if (changed) { renderStatic(D); apply(); }
+      if (txt === RAW) return;
+      RAW = txt; D = d; liveAdjust(); renderStatic(D); apply();
       return;
     } catch (e) { /* try next */ }
   }
@@ -292,7 +316,8 @@ $('preset').addEventListener('pointerup', () => {
 async function wake() { try { await navigator.wakeLock?.request('screen'); } catch (e) {} }
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { wake(); load(); } });
 
-wake(); load(); tick();
+wake(); load(); loadNFL(); tick();
+setInterval(loadNFL, NFL_MS);
 setInterval(load, POLL_MS); setInterval(tick, 20000);
 setInterval(() => { if (D && !manual) { const want = autoPreset(D); if (!$('preset').textContent.endsWith(PRESET_NAME[want])) apply(); } }, 60000);
 </script>
