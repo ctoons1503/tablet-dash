@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T03:05:00Z",
+  "updated": "2026-12-08T17:56:31.906Z",
   "league": {
     "name": "King of the F",
-    "week": 13,
+    "week": 14,
     "phase": "regular_season",
     "regSeasonEndWeek": 14,
     "playoffTeams": 6,
@@ -16,32 +16,31 @@
   },
   "forcePreset": null,
   "matchup": {
-    "week": 13,
+    "week": 14,
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 210.44,
-      "proj": 185.48,
-      "winProb": 0.99,
-      "left": 0
+      "points": 0,
+      "proj": 166.03,
+      "winProb": 0.65,
+      "left": 9
     },
     "opp": {
-      "name": "Lemme see ur TDS",
-      "points": 142.92,
-      "proj": 179.89,
-      "winProb": 0.01,
-      "left": 10,
+      "name": "ALL IN",
+      "points": 0,
+      "proj": 143.14,
+      "winProb": 0.35,
+      "left": 9,
       "pending": [
+        "MIN",
+        "KC",
         "DET",
-        "TEN",
-        "MIA",
-        "NO",
-        "NYG",
-        "DET",
-        "GB",
-        "ATL",
         "JAX",
-        "TB"
+        "NYG",
+        "WSH",
+        "WSH",
+        "WSH",
+        "MIN"
       ]
     }
   },
@@ -50,236 +49,227 @@
       "slot": "QB",
       "name": "Joe Burrow",
       "team": "CIN",
-      "points": 24.24,
-      "status": "done"
+      "points": 0,
+      "status": "yet"
     },
     {
       "slot": "RB",
       "name": "Bucky Irving",
       "team": "TB",
-      "points": 20.8,
-      "status": "done"
+      "points": 0,
+      "status": "yet"
     },
     {
       "slot": "RB",
       "name": "Jonah Coleman",
       "team": "DEN",
-      "points": 16.3,
-      "status": "done"
-    },
-    {
-      "slot": "WR",
-      "name": "CeeDee Lamb",
-      "team": "DAL",
-      "points": 34.4,
-      "status": "done"
+      "points": 0,
+      "status": "yet"
     },
     {
       "slot": "WR",
       "name": "Christian Watson",
       "team": "GB",
-      "points": 35.3,
-      "status": "done"
+      "points": 0,
+      "status": "yet"
     },
     {
       "slot": "TE",
-      "name": "Hunter Henry",
-      "team": "NE",
-      "points": 11.3,
-      "status": "done"
+      "name": "Brock Bowers",
+      "team": "LV",
+      "points": 0,
+      "status": "yet"
     },
     {
       "slot": "FLEX",
       "name": "James Cook III",
       "team": "BUF",
-      "points": 14.3,
-      "status": "done"
+      "points": 0,
+      "status": "yet"
     },
     {
       "slot": "FLEX",
       "name": "Zach Charbonnet",
       "team": "SEA",
-      "points": 24.2,
-      "status": "done"
+      "points": 0,
+      "status": "yet"
     },
     {
       "slot": "K",
       "name": "Jason Myers",
       "team": "SEA",
-      "points": 2.0,
-      "status": "done"
+      "points": 0,
+      "status": "yet"
     },
     {
       "slot": "DEF",
       "name": "Packers",
       "team": "GB",
-      "points": 28.0,
-      "status": "done"
+      "points": 0,
+      "status": "yet"
     }
   ],
   "bench": [
     {
-      "name": "Bryce Young",
-      "pos": "QB",
-      "points": 46.2
-    },
-    {
-      "name": "Ameer Abdullah",
-      "pos": "RB",
-      "points": 10.05
-    },
-    {
-      "name": "Andrei Iosivas",
-      "pos": "WR",
-      "points": 7.5
-    },
-    {
-      "name": "Sean Tucker",
-      "pos": "RB",
-      "points": 4.4
+      "name": "CeeDee Lamb",
+      "points": 0
     },
     {
       "name": "Braelon Allen",
-      "pos": "RB",
+      "points": 0
+    },
+    {
+      "name": "Sean Tucker",
+      "points": 0
+    },
+    {
+      "name": "Bryce Young",
+      "points": 0
+    },
+    {
+      "name": "Ameer Abdullah",
       "points": 0
     }
   ],
-  "injured": [
-    {
-      "name": "Brock Bowers",
-      "pos": "TE",
-      "status": "O"
-    }
-  ],
+  "injured": [],
   "standings": [
     {
       "rank": 1,
       "name": "MFAM1503",
-      "w": 10,
+      "w": 11,
       "l": 2,
-      "pf": 2464.62,
+      "pf": 2685.26,
       "clinched": true
     },
     {
       "rank": 2,
       "name": "Reason_ACXV",
       "w": 9,
-      "l": 3,
-      "pf": 2217.47,
+      "l": 4,
+      "pf": 2333.97,
       "clinched": true
     },
     {
       "rank": 3,
       "name": "Lemme see ur TDS",
       "w": 8,
-      "l": 4,
-      "pf": 2062.95
+      "l": 5,
+      "pf": 2205.87,
+      "clinched": true
     },
     {
       "rank": 4,
       "name": "MakeFantsyGreatAgain",
-      "w": 6,
+      "w": 7,
       "l": 6,
-      "pf": 2137.24
+      "pf": 2336.36,
+      "clinched": false
     },
     {
       "rank": 5,
       "name": "LOSTVASQUEZ",
-      "w": 6,
+      "w": 7,
       "l": 6,
-      "pf": 2003.34
+      "pf": 2157.12,
+      "clinched": false
     },
     {
       "rank": 6,
-      "name": "ALL IN",
-      "w": 6,
+      "name": "TaKing Ws",
+      "w": 7,
       "l": 6,
-      "pf": 1985.73
+      "pf": 2118.55,
+      "clinched": false
     },
     {
       "rank": 7,
-      "name": "TaKing Ws",
+      "name": "ALL IN",
       "w": 6,
-      "l": 6,
-      "pf": 1979.89
+      "l": 7,
+      "pf": 2146.51,
+      "clinched": false
     },
     {
       "rank": 8,
       "name": "THE TROOP",
-      "w": 5,
+      "w": 6,
       "l": 7,
-      "pf": 1880.49
+      "pf": 2071.4,
+      "clinched": false
     },
     {
       "rank": 9,
-      "name": "JUST WIN BABY !!!",
-      "w": 4,
+      "name": "Papi Lou",
+      "w": 5,
       "l": 8,
-      "pf": 2057.65
+      "pf": 2093.2,
+      "clinched": false
     },
     {
       "rank": 10,
-      "name": "HUNCHO SQUAD!!",
+      "name": "JUST WIN BABY !!!",
       "w": 4,
-      "l": 8,
-      "pf": 1869.5
+      "l": 9,
+      "pf": 2202.37,
+      "clinched": false
     },
     {
       "rank": 11,
-      "name": "Papi Lou",
+      "name": "HUNCHO SQUAD!! 🔥💨",
       "w": 4,
-      "l": 8,
-      "pf": 1820.12
+      "l": 9,
+      "pf": 1996.45,
+      "clinched": false
     },
     {
       "rank": 12,
       "name": "FTOWN BOOMS",
       "w": 4,
-      "l": 8,
-      "pf": 1617.42
+      "l": 9,
+      "pf": 1761.21,
+      "clinched": false
     }
   ],
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 138.66,
-      "b": "HUNCHO SQUAD!!",
-      "bp": 117.65
+      "ap": 0,
+      "b": "THE TROOP",
+      "bp": 0
     },
     {
       "a": "ALL IN",
-      "ap": 155.98,
-      "b": "Papi Lou",
-      "bp": 273.08
+      "ap": 0,
+      "b": "MFAM1503",
+      "bp": 0
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 142.92,
-      "b": "MFAM1503",
-      "bp": 210.44
+      "ap": 0,
+      "b": "JUST WIN BABY !!!",
+      "bp": 0
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 143.79,
+      "ap": 0,
+      "b": "LOSTVASQUEZ",
+      "bp": 0
+    },
+    {
+      "a": "HUNCHO SQUAD!! 🔥💨",
+      "ap": 0,
       "b": "MakeFantsyGreatAgain",
-      "bp": 199.12
+      "bp": 0
     },
     {
-      "a": "JUST WIN BABY !!!",
-      "ap": 135.56,
-      "b": "THE TROOP",
-      "bp": 187.51
-    },
-    {
-      "a": "LOSTVASQUEZ",
-      "ap": 150.66,
+      "a": "Papi Lou",
+      "ap": 0,
       "b": "Reason_ACXV",
-      "bp": 116.5
+      "bp": 0
     }
   ],
   "next": null,
   "events": [
-    "Christian Watson has 35.3 points, your top scorer so far.",
-    "Papi Lou has the highest score of the week so far at 273.08."
+    "Week 13 final: MFAM1503 won 220.64 to 142.92."
   ]
 }
