@@ -1,0 +1,360 @@
+{
+  "league": "King of the F",
+  "platform": "yahoo",
+  "season": 2026,
+  "source": "Yahoo get_league_info statModifiers",
+  "note": "Stat keys match the names in roster stats. Scope separates duplicate names: Sack/Int/Ret TD appear for both offense and defense.",
+  "modifiers": [
+    {
+      "statId": "2",
+      "key": "Comp",
+      "name": "Completions",
+      "points": 1,
+      "scope": "offense"
+    },
+    {
+      "statId": "4",
+      "key": "Pass Yds",
+      "name": "Passing Yards",
+      "points": 0.04,
+      "scope": "offense"
+    },
+    {
+      "statId": "5",
+      "key": "Pass TD",
+      "name": "Passing Touchdowns",
+      "points": 6,
+      "scope": "offense"
+    },
+    {
+      "statId": "6",
+      "key": "Int",
+      "name": "Interceptions",
+      "points": -2,
+      "scope": "offense"
+    },
+    {
+      "statId": "7",
+      "key": "Sack",
+      "name": "Sacks taken",
+      "points": -2,
+      "scope": "offense"
+    },
+    {
+      "statId": "9",
+      "key": "Rush Yds",
+      "name": "Rushing Yards",
+      "points": 0.1,
+      "scope": "offense"
+    },
+    {
+      "statId": "10",
+      "key": "Rush TD",
+      "name": "Rushing Touchdowns",
+      "points": 6,
+      "scope": "offense"
+    },
+    {
+      "statId": "11",
+      "key": "Rec",
+      "name": "Receptions",
+      "points": 1,
+      "scope": "offense"
+    },
+    {
+      "statId": "12",
+      "key": "Rec Yds",
+      "name": "Receiving Yards",
+      "points": 0.1,
+      "scope": "offense"
+    },
+    {
+      "statId": "13",
+      "key": "Rec TD",
+      "name": "Receiving Touchdowns",
+      "points": 6,
+      "scope": "offense"
+    },
+    {
+      "statId": "14",
+      "key": "Ret Yds",
+      "name": "Return Yards",
+      "points": 0.05,
+      "scope": "offense"
+    },
+    {
+      "statId": "15",
+      "key": "Ret TD",
+      "name": "Return Touchdowns",
+      "points": 7,
+      "scope": "offense"
+    },
+    {
+      "statId": "16",
+      "key": "2-PT",
+      "name": "2-Point Conversions",
+      "points": 2,
+      "scope": "offense"
+    },
+    {
+      "statId": "17",
+      "key": "Fum",
+      "name": "Fumbles",
+      "points": -1,
+      "scope": "offense"
+    },
+    {
+      "statId": "18",
+      "key": "Fum Lost",
+      "name": "Fumbles Lost",
+      "points": -2,
+      "scope": "offense"
+    },
+    {
+      "statId": "57",
+      "key": "Off Fumb TD",
+      "name": "Offensive Fumble Return TD",
+      "points": 6,
+      "scope": "offense"
+    },
+    {
+      "statId": "58",
+      "key": "Pick Six",
+      "name": "Pick Sixes Thrown",
+      "points": -6,
+      "scope": "offense"
+    },
+    {
+      "statId": "59",
+      "key": "40 Yd Comp",
+      "name": "40+ Yard Completions",
+      "points": 5,
+      "scope": "offense"
+    },
+    {
+      "statId": "60",
+      "key": "40 Yd Pass TD",
+      "name": "40+ Yard Passing Touchdowns",
+      "points": 15,
+      "scope": "offense"
+    },
+    {
+      "statId": "61",
+      "key": "40 Yd Rush",
+      "name": "40+ Yard Run",
+      "points": 5,
+      "scope": "offense"
+    },
+    {
+      "statId": "62",
+      "key": "40 Yd Rush TD",
+      "name": "40+ Yard Rushing Touchdowns",
+      "points": 10,
+      "scope": "offense"
+    },
+    {
+      "statId": "63",
+      "key": "40 Yd Rec",
+      "name": "40+ Yard Receptions",
+      "points": 5,
+      "scope": "offense"
+    },
+    {
+      "statId": "64",
+      "key": "40 Yd Rec TD",
+      "name": "40+ Yard Receiving Touchdowns",
+      "points": 10,
+      "scope": "offense"
+    },
+    {
+      "statId": "19",
+      "key": "FG 0-19",
+      "name": "Field Goals 0-19 Yards",
+      "points": 1,
+      "scope": "kicker"
+    },
+    {
+      "statId": "20",
+      "key": "FG 20-29",
+      "name": "Field Goals 20-29 Yards",
+      "points": 2,
+      "scope": "kicker"
+    },
+    {
+      "statId": "21",
+      "key": "FG 30-39",
+      "name": "Field Goals 30-39 Yards",
+      "points": 3,
+      "scope": "kicker"
+    },
+    {
+      "statId": "22",
+      "key": "FG 40-49",
+      "name": "Field Goals 40-49 Yards",
+      "points": 4,
+      "scope": "kicker"
+    },
+    {
+      "statId": "23",
+      "key": "FG 50+",
+      "name": "Field Goals 50+ Yards",
+      "points": 5,
+      "scope": "kicker"
+    },
+    {
+      "statId": "24",
+      "key": "FGM 0-19",
+      "name": "Field Goals Missed 0-19 Yards",
+      "points": -0.5,
+      "scope": "kicker"
+    },
+    {
+      "statId": "25",
+      "key": "FGM 20-29",
+      "name": "Field Goals Missed 20-29 Yards",
+      "points": -1,
+      "scope": "kicker"
+    },
+    {
+      "statId": "26",
+      "key": "FGM 30-39",
+      "name": "Field Goals Missed 30-39 Yards",
+      "points": -2,
+      "scope": "kicker"
+    },
+    {
+      "statId": "27",
+      "key": "FGM 40-49",
+      "name": "Field Goals Missed 40-49 Yards",
+      "points": -3,
+      "scope": "kicker"
+    },
+    {
+      "statId": "28",
+      "key": "FGM 50+",
+      "name": "Field Goals Missed 50+ Yards",
+      "points": -4,
+      "scope": "kicker"
+    },
+    {
+      "statId": "29",
+      "key": "PAT Made",
+      "name": "Point After Attempt Made",
+      "points": 1,
+      "scope": "kicker"
+    },
+    {
+      "statId": "30",
+      "key": "PAT Miss",
+      "name": "Point After Attempt Missed",
+      "points": -2,
+      "scope": "kicker"
+    },
+    {
+      "statId": "32",
+      "key": "Sack",
+      "name": "Sack",
+      "points": 2,
+      "scope": "defense"
+    },
+    {
+      "statId": "33",
+      "key": "Int",
+      "name": "Interception",
+      "points": 5,
+      "scope": "defense"
+    },
+    {
+      "statId": "34",
+      "key": "Fum Rec",
+      "name": "Fumble Recovery",
+      "points": 2,
+      "scope": "defense"
+    },
+    {
+      "statId": "35",
+      "key": "TD",
+      "name": "Touchdown",
+      "points": 6,
+      "scope": "defense"
+    },
+    {
+      "statId": "36",
+      "key": "Safe",
+      "name": "Safety",
+      "points": 2,
+      "scope": "defense"
+    },
+    {
+      "statId": "37",
+      "key": "Blk Kick",
+      "name": "Block Kick",
+      "points": 3,
+      "scope": "defense"
+    },
+    {
+      "statId": "49",
+      "key": "Ret TD",
+      "name": "Kickoff and Punt Return Touchdowns",
+      "points": 6,
+      "scope": "defense"
+    },
+    {
+      "statId": "68",
+      "key": "TFL",
+      "name": "Tackles for Loss",
+      "points": 1,
+      "scope": "defense"
+    },
+    {
+      "statId": "50",
+      "key": "Pts Allow 0",
+      "name": "Points Allowed 0 points",
+      "points": 10,
+      "scope": "defense"
+    },
+    {
+      "statId": "51",
+      "key": "Pts Allow 1-6",
+      "name": "Points Allowed 1-6 points",
+      "points": 7,
+      "scope": "defense"
+    },
+    {
+      "statId": "52",
+      "key": "Pts Allow 7-13",
+      "name": "Points Allowed 7-13 points",
+      "points": 4,
+      "scope": "defense"
+    },
+    {
+      "statId": "53",
+      "key": "Pts Allow 14-20",
+      "name": "Points Allowed 14-20 points",
+      "points": 1,
+      "scope": "defense"
+    },
+    {
+      "statId": "54",
+      "key": "Pts Allow 21-27",
+      "name": "Points Allowed 21-27 points",
+      "points": 0,
+      "scope": "defense"
+    },
+    {
+      "statId": "55",
+      "key": "Pts Allow 28-34",
+      "name": "Points Allowed 28-34 points",
+      "points": -1,
+      "scope": "defense"
+    },
+    {
+      "statId": "56",
+      "key": "Pts Allow 35+",
+      "name": "Points Allowed 35+ points",
+      "points": -4,
+      "scope": "defense"
+    }
+  ],
+  "rosterPositions": "QB1 RB2 WR2 TE1 W/R/T2 K1 DEF1 BN5 IR2"
+}
