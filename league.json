@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T17:56:31.906Z",
+  "updated": "2026-12-09T18:30:14.098Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -21,24 +21,25 @@
     "me": {
       "name": "MFAM1503",
       "points": 0,
-      "proj": 166.03,
-      "winProb": 0.65,
-      "left": 9
+      "proj": 179.99,
+      "winProb": 0.68,
+      "left": 10
     },
     "opp": {
       "name": "ALL IN",
       "points": 0,
-      "proj": 143.14,
-      "winProb": 0.35,
-      "left": 9,
+      "proj": 152.23,
+      "winProb": 0.32,
+      "left": 10,
       "pending": [
         "MIN",
         "KC",
+        "WSH",
         "DET",
         "JAX",
         "NYG",
         "WSH",
-        "WSH",
+        "PHI",
         "WSH",
         "MIN"
       ]
@@ -54,15 +55,15 @@
     },
     {
       "slot": "RB",
-      "name": "Bucky Irving",
-      "team": "TB",
+      "name": "James Cook III",
+      "team": "BUF",
       "points": 0,
       "status": "yet"
     },
     {
       "slot": "RB",
-      "name": "Jonah Coleman",
-      "team": "DEN",
+      "name": "Zach Charbonnet",
+      "team": "SEA",
       "points": 0,
       "status": "yet"
     },
@@ -70,6 +71,13 @@
       "slot": "WR",
       "name": "Christian Watson",
       "team": "GB",
+      "points": 0,
+      "status": "yet"
+    },
+    {
+      "slot": "WR",
+      "name": "Tre Tucker",
+      "team": "LV",
       "points": 0,
       "status": "yet"
     },
@@ -82,15 +90,15 @@
     },
     {
       "slot": "FLEX",
-      "name": "James Cook III",
-      "team": "BUF",
+      "name": "Jonah Coleman",
+      "team": "DEN",
       "points": 0,
       "status": "yet"
     },
     {
       "slot": "FLEX",
-      "name": "Zach Charbonnet",
-      "team": "SEA",
+      "name": "Bucky Irving",
+      "team": "TB",
       "points": 0,
       "status": "yet"
     },
@@ -103,8 +111,8 @@
     },
     {
       "slot": "DEF",
-      "name": "Packers",
-      "team": "GB",
+      "name": "Raiders",
+      "team": "LV",
       "points": 0,
       "status": "yet"
     }
@@ -115,19 +123,19 @@
       "points": 0
     },
     {
-      "name": "Braelon Allen",
-      "points": 0
-    },
-    {
-      "name": "Sean Tucker",
-      "points": 0
-    },
-    {
       "name": "Bryce Young",
       "points": 0
     },
     {
-      "name": "Ameer Abdullah",
+      "name": "Pat Freiermuth",
+      "points": 0
+    },
+    {
+      "name": "Mack Hollins",
+      "points": 0
+    },
+    {
+      "name": "Packers",
       "points": 0
     }
   ],
