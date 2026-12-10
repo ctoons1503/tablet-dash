@@ -285,7 +285,7 @@ style.textContent+=`
 const nav=document.createElement('nav'),panel=document.createElement('section'),grid=document.querySelector('#app .grid');
 nav.id='nav2';panel.id='view2';panel.hidden=true;grid.before(nav);grid.after(panel);
 let page=0,snapshot=null,board=null,plays=[],lastBoard=0,seen={},queue=[],playing=false;
-const tabs=['Home','War Room','Enemy Intel','Red Zone','Championship','Decals','Injury Intel'];
+const tabs=['Home','War Room','Enemy Intel','Red Zone','Championship','Decals','Injury Intel',"Piggy’s Picks"];
 nav.innerHTML=tabs.map((n,i)=>'<button class="'+(i?'':'active')+'">'+n+'</button>').join('')+'<span id="mode2">ARENA</span>';
 
 let shelf=0;
@@ -326,9 +326,91 @@ style.textContent+=`
 .locker footer{letter-spacing:.06em;font-size:.93vw}
 @media(orientation:portrait){.locker .patch{width:35vw;height:32vw}.shelves button,.locker .patches span,.locker .patches em,.locker footer{font-size:2.3vw}.locker .patches article{font-size:3.3vw}.locker .patch b{font-size:4.6vw}}
 `;
+const kick14={"NE":"2026-12-11T01:15Z","MIN":"2026-12-11T01:15Z","CIN":"2026-12-13T18:00Z","KC":"2026-12-13T18:00Z","CLE":"2026-12-13T18:00Z","ATL":"2026-12-13T18:00Z","DET":"2026-12-13T18:00Z","TEN":"2026-12-13T18:00Z","MIA":"2026-12-13T18:00Z","CHI":"2026-12-13T18:00Z","NYJ":"2026-12-13T18:00Z","DEN":"2026-12-13T18:00Z","PHI":"2026-12-13T18:00Z","IND":"2026-12-13T18:00Z","WSH":"2026-12-13T18:00Z","HOU":"2026-12-13T18:00Z","CAR":"2026-12-13T18:00Z","NO":"2026-12-13T18:00Z","BAL":"2026-12-13T18:00Z","TB":"2026-12-13T18:00Z","LV":"2026-12-13T21:05Z","LAC":"2026-12-13T21:05Z","SF":"2026-12-13T21:25Z","LAR":"2026-12-13T21:25Z","SEA":"2026-12-13T21:25Z","NYG":"2026-12-13T21:25Z","GB":"2026-12-14T01:20Z","BUF":"2026-12-14T01:20Z","JAX":"2026-12-15T01:15Z","PIT":"2026-12-15T01:15Z"};
+let pool14=null,sub14=0,feed14=[],stamp14='',last14=0,offline14=false;
+const pairs14='MIN/NE CLE/ATL DET/TEN CHI/MIA DEN/NYJ PHI/IND HOU/WSH CAR/NO BAL/TB LV/LAC KC/CIN SF/LAR SEA/NYG BUF/GB JAX/PIT'.split(' ').map(x=>x.split('/'));
+function valid14(a){return Array.isArray(a)&&a.length===18&&new Set(a.map(r=>r[0])).size===18&&a.some(r=>r[0]==='Piggy')&&a.every(([n,p,t])=>typeof n==='string'&&/^[a-zA-Z ]{1,20}$/.test(n)&&Array.isArray(p)&&p.every(i=>Number.isInteger(i)&&i>=0&&i<15)&&Number.isInteger(t))}
+try{let a=JSON.parse(localStorage.getItem('pool2026w14'));if(!pool14&&valid14(a))pool14=a;let b=JSON.parse(localStorage.getItem('scores2026w14'));if(b){feed14=b.f;stamp14=b.s;offline14=true}}catch{}
+style.textContent+=`
+#app #nav2 button:nth-child(8){background:linear-gradient(115deg,#ffcc67,#ff9467);color:#281124;font-weight:900;border-color:#ffdfa2}
+#app #nav2 button:nth-child(8).active{box-shadow:inset 0 -4px #fff}
+@media(max-width:900px){#app #nav2 #mode2{display:none}}
+#picks14{grid-column:1/-1;min-width:0;width:100%;font:14px/1.45 system-ui;text-align:left;color:#eee9ff;letter-spacing:0;text-transform:none;padding-bottom:30px}
+#picks14 *{box-sizing:border-box}
+#picks14 header,#picks14 article{display:block;position:relative;height:auto;padding:14px;border:1px solid #58416c;border-radius:15px;background:linear-gradient(120deg,#211732,#100f24);overflow:hidden}
+#picks14 header{background:radial-gradient(ellipse at 95% 0,#983b48,transparent 65%),linear-gradient(110deg,#321834,#24102e);border-color:#d79b54}
+#picks14 h2{font:900 clamp(21px,2.2vw,32px)/1.1 system-ui;margin:5px 0 10px;color:#fff5dd;letter-spacing:-.6px}
+#picks14 b,#picks14 .gold{color:#ffcf72}#picks14 .tag{font:bold 11px/1.6 monospace;letter-spacing:1.4px;color:#ffd493}
+#picks14 .links{display:flex;gap:5px;margin:10px 0}
+#picks14 button,#picks14 label{display:block;flex:1;padding:10px 3px;font:700 13px system-ui;border:1px solid #58416c;border-radius:10px;background:#21172f;color:#ece1ff;text-align:center;cursor:pointer}
+#picks14 .on{color:#221026;background:#ffcd70}
+#picks14 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:9px}
+#picks14 .track{background:#503550;border-radius:6px;height:6px;margin:9px 0;overflow:hidden}
+#picks14 i{display:block;height:100%;background:linear-gradient(90deg,#ff724f,#ffdb70)}
+#picks14 .scroll{overflow:auto;max-height:60vh;border-radius:12px;border:1px solid #543957}
+#picks14 table{border-collapse:separate;border-spacing:0;width:100%;font:600 13px system-ui;color:#edeaff;text-align:center}
+#picks14 td,#picks14 th{padding:10px 7px;white-space:nowrap;border-bottom:1px solid #392d4a;background:#131229}
+#picks14 th{position:sticky;top:0;z-index:2;background:#382447;color:#ffda98}
+#picks14 tr>:first-child{position:sticky;left:0;z-index:1;text-align:left}
+#picks14 thead th:first-child{z-index:3}
+#picks14 .pig td{background:#53301e;color:#ffdf90;border-block:1px solid #faca69}
+#picks14 .win{color:#67ffca!important}#picks14 .loss{color:#ff899d!important}
+#picks14 .note{font-size:12px;color:#c7b8d7;margin:10px 0}
+`;
+async function sync14(){
+ last14=Date.now();
+ try{
+ let r=await window.fetch(new URL('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14'),{cache:'no-store',signal:window.AbortSignal?.timeout?.(12000)});
+ let json=await r.json(),f=pairs14.map(pair=>{
+ let e=json.events.find(e=>/^2026-12-1[0-5]/.test(e.date)&&pair.every(n=>e.competitions[0].competitors.some(c=>c.team.abbreviation===n)));
+ let s=pair.map(n=>+e.competitions[0].competitors.find(c=>c.team.abbreviation===n).score),t=e.status.type;
+ if(!s.every(Number.isFinite))throw Error();
+ return {s,done:!!t.completed,live:t.state==='in',date:e.date}
+ });
+ if(feed14.some((v,i)=>v.done&&!f[i].done))throw Error();
+ feed14=f;stamp14=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});offline14=false;
+ try{localStorage.setItem('scores2026w14',JSON.stringify({f,s:stamp14}))}catch{}
+ }catch{offline14=true}
+ if(page===7)renderPicks()
+}
+function renderPicks(){
+ if(!pool14){
+ if(panel.querySelector('#load14'))return;
+ panel.innerHTML='<div id="picks14"><header><div class="tag">NFL / WEEK 14</div><h2>Piggy’s Path to Victory</h2>Load all 18 entries from Piggy-Week14.json. Your picks stay on this device.<br><br><label>Open private board<input id="load14" type="file" hidden></label><div id="err14"></div></header></div>';
+ el('load14').onchange=async e=>{try{let a=JSON.parse(await e.target.files[0].text());if(!valid14(a))throw Error();pool14=a;try{localStorage.setItem('pool2026w14',JSON.stringify(a))}catch{}renderPicks()}catch{el('err14').textContent='Choose the Week 14 JSON file.'}};return}
+ if(Date.now()-last14>60000)sync14();
+ let games=pairs14.map((pair,i)=>{let f=feed14[i]||{date:kick14[pair[0]]},s=f.s||[0,0];return {...f,pair,i,w:f.done?Math.sign(s[1]-s[0])===0?2:+(s[1]>s[0]):-1}}),
+ rows=pool14.map(([name,list,t])=>{let picks=games.map(g=>+list.includes(g.i));return {name,t,picks,w:games.filter(g=>g.w===picks[g.i]).length}}),
+ pig=rows.find(r=>r.name==='Piggy'),left=games.filter(g=>g.w<0),total=games[14].done?games[14].s.reduce((a,b)=>a+b):null;
+ rows.forEach(r=>{r.gap=total===null?0:Math.abs(r.t-total);r.diff=left.filter(g=>r.picks[g.i]!==pig.picks[g.i])});
+ rows.sort((a,b)=>b.w-a.w||a.gap-b.gap||Number(b===pig)-Number(a===pig));
+ let rank=rows.findIndex(r=>r.w===pig.w&&r.gap===pig.gap)+1,top=rows.filter(r=>r.w===rows[0].w&&r.gap===rows[0].gap),out=rows.some(r=>r.w-pig.w>r.diff.length||r.w-pig.w===r.diff.length&&r.gap<pig.gap);
+ let pick=g=>g.pair[pig.picks[g.i]],against=g=>rows.filter(r=>r.diff.includes(g)),must=g=>against(g).filter(r=>r.w-pig.w+2>r.diff.length||r.w-pig.w+2===r.diff.length&&r.gap<pig.gap);
+ let order=left.slice().sort((a,b)=>must(b).length-must(a).length||against(b).length-against(a).length),key=order[0];
+ let msg=!left.length?(rank===1?(top.length>1?'Split win with '+top.filter(r=>r!==pig).map(r=>r.name).join(', '):'Piggy wins the pool!'):'Winner · '+top.map(r=>r.name).join(', ')):out?'Out of first-place contention':key&&must(key).length?'Root for '+pick(key)+' to beat '+must(key).map(r=>r.name).join(', '):rank===1?'Defend the lead':'Chasing '+rows[0].name+' · '+(rows[0].w-pig.w)+' wins back';
+ let html='<header><div class="tag">★ WEEK 14  /  '+(15-left.length)+' OF 15 FINAL</div><h2>Piggy’s Path to Victory</h2><b>'+(rows.filter(r=>r.w===pig.w&&r.gap===pig.gap).length>1?'T':'#')+''+rank+' of 18　 •　'+pig.w+' wins　 •　Final # 42</b><div class="track"><i style="width:'+((15-left.length)/15*100)+'%"></i></div>'+msg+'</header><div class="links">'+['Victory path','Standings','Full board','Games'].map((s,i)=>'<button data-pick="'+i+'" class="'+(i===sub14?'on':'')+'">'+s+'</button>').join('')+'</div>';
+ if(sub14===0||sub14===3){
+ html+='<div class="cards">'+(sub14===3?games:order.length?order:games).map(g=>{
+ let n=against(g),m=must(g),a=pick(g),b=g.pair[1-pig.picks[g.i]],res=g.w===2?'PUSH':g.w<0?g.live?'LIVE':'UP NEXT':g.w===pig.picks[g.i]?'✓ WON':'× LOST';
+ let label=g.done||g.live?g.pair.map((v,i)=>v+' '+g.s[i]).join(' · '):g.date?new Date(g.date).toLocaleString('en-US',{weekday:'short',hour:'numeric',minute:'2-digit'}):'Game '+(g.i+1);
+ return '<article><div class="tag">'+(!out&&m.length?'◆ MUST HOLD':res)+'　/　'+label+'</div><h2>'+a+' <span style="font-size:15px;color:#b9accd">vs '+b+'</span></h2>'+(g.done?'Final · '+res:'<b>'+n.length+' rivals on '+b+'</b><div class="track"><i style="width:'+n.length/17*100+'%"></i></div>'+(n.length?(m.length&&!out?'A loss puts first out of reach against '+m.map(r=>r.name).join(', '):'Gain a win on '+n.map(r=>r.name).join(', ')):'Everyone agrees'))+'</article>'
+ }).join('')+'</div>'
+ }else{
+ let full=sub14===2;
+ html+='<div class="scroll"><table><thead><tr><th>Player</th><th>Wins</th><th>Final #</th>'+(full?games.map(g=>'<th>'+g.pair.join('<br>')+'</th>').join(''):'<th>Back</th><th>Vs Piggy¹</th>')+'</tr></thead><tbody>'+rows.map(r=>'<tr class="'+(r===pig?'pig':'')+'"><td>'+(r===pig?'★ ':'')+(rows.findIndex(x=>x.w===r.w&&x.gap===r.gap)+1)+'　'+r.name+'</td><td>'+r.w+'</td><td>'+r.t+'</td>'+(full?games.map(g=>'<td class="'+(g.w===r.picks[g.i]?'win':g.w===1-r.picks[g.i]?'loss':'')+'">'+g.pair[r.picks[g.i]]+(g.w===r.picks[g.i]?' ✓':g.w===1-r.picks[g.i]?' ×':'')+'</td>').join(''):'<td>'+(rows[0].w-r.w)+'</td><td>'+(r===pig?'—':r.diff.length)+'</td>')+'</tr>').join('')+'</tbody></table></div>'+(full?'':'<div class="note">¹ Remaining games picked differently from Piggy.</div>')
+ }
+ html+='<div class="note">ESPN · '+(offline14?stamp14?'Cached '+stamp14:'Scores unavailable':stamp14?'Checked '+stamp14:'Checking scores…')+' · Finals only. Ties push. Closest to PIT + JAX total'+(total===null?'':' ('+total+')')+' breaks ties, then split.</div>';
+ if(panel.firstElementChild?.id==='picks14'&&panel.firstElementChild._key===html)return;
+ let x=panel.querySelector('.scroll'),pos=x?[x.scrollLeft,x.scrollTop]:[0,0],y=panel.scrollTop;
+ panel.innerHTML='<div id="picks14">'+html+'</div>';el('picks14')._key=html;
+ panel.scrollTop=y;panel.querySelector('.scroll')?.scrollTo(...pos);
+ panel.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{sub14=+b.dataset.pick;renderPicks()})
+}
+
+
 function select(i){page=(i+tabs.length)%tabs.length;grid.hidden=!!page;panel.hidden=!page;[...nav.querySelectorAll('button')].forEach((b,k)=>b.classList.toggle('active',k===page));panel.scrollTop=0;draw();}
 nav.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>select(i));
-let start;document.addEventListener('touchstart',e=>{start=e.touches[0]},{passive:true});
+let start;document.addEventListener('touchstart',e=>{start=e.target.closest('#picks14')?null:e.touches[0]},{passive:true});
 document.addEventListener('touchend',e=>{if(!start)return;let t=e.changedTouches[0],x=t.clientX-start.clientX,y=t.clientY-start.clientY;if(Math.abs(x)>80&&Math.abs(x)>2*Math.abs(y))select(page+(x<0?1:-1));start=null},{passive:true});
 const box=(title,body)=>'<section class="pn"><h3>'+esc(title)+'</h3>'+body+'</section>',row=(x,y)=>'<div class="rw"><span>'+esc(String(x))+'</span><span class="pts">'+esc(String(y))+'</span></div>',para=x=>'<p>'+esc(x)+'</p>';
 const points=x=>Number(x||0).toFixed(1);
@@ -376,7 +458,7 @@ function flagInj(){
 }
 window.refreshPhoneInj=refreshInj;setInterval(refreshInj,300000);setTimeout(refreshInj,500);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-(esp?.time||0)>300000)refreshInj()});
 
-function draw(){
+function draw(){if(page===7){renderPicks();return}
  if(!D)return;
  let m=D.matchup,a=m.me,b=m.opp,margin=a.points-b.points,gap=a.proj-b.proj,playingNow=m.status==='in_progress'&&(a.points||b.points||D.roster.some(p=>p.status==='live'));
  let final=['postevent','final','completed'].includes(m.status),gold=/playoff/i.test(D.league.phase),close=playingNow&&Math.abs(margin)<=3;
