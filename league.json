@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T03:59:57.712Z",
+  "updated": "2026-12-11T04:29:47.272Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -21,27 +21,24 @@
     "me": {
       "name": "MFAM1503",
       "points": 0,
-      "proj": 181.4,
-      "winProb": 0.74,
+      "proj": 181.38,
+      "winProb": 0.72,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
-      "points": 49.64,
-      "proj": 158.09,
-      "winProb": 0.26,
-      "left": 10,
+      "points": 57.54,
+      "proj": 158.11,
+      "winProb": 0.28,
+      "left": 7,
       "pending": [
-        "MIN",
         "KC",
         "CLE",
         "DET",
-        "MIN",
         "NYG",
         "DEN",
         "CIN",
-        "WSH",
-        "MIN"
+        "WSH"
       ]
     }
   },
@@ -241,13 +238,13 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 5.3,
+      "ap": 7.5,
       "b": "THE TROOP",
       "bp": 0
     },
     {
       "a": "ALL IN",
-      "ap": 49.64,
+      "ap": 57.54,
       "b": "MFAM1503",
       "bp": 0
     },
