@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T04:29:47.272Z",
+  "updated": "2026-12-11T18:30:14.509Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -21,15 +21,15 @@
     "me": {
       "name": "MFAM1503",
       "points": 0,
-      "proj": 181.38,
-      "winProb": 0.72,
+      "proj": 178.21,
+      "winProb": 0.7,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
       "points": 57.54,
-      "proj": 158.11,
-      "winProb": 0.28,
+      "proj": 157.88,
+      "winProb": 0.3,
       "left": 7,
       "pending": [
         "KC",
@@ -108,8 +108,8 @@
     },
     {
       "slot": "DEF",
-      "name": "Raiders",
-      "team": "LV",
+      "name": "Buccaneers",
+      "team": "TB",
       "points": 0,
       "status": "yet"
     }
@@ -128,8 +128,8 @@
       "points": 0
     },
     {
-      "name": "Mack Hollins",
-      "points": 3.4
+      "name": "Josh Cameron",
+      "points": 0
     },
     {
       "name": "Packers",
