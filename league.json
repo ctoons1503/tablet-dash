@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T03:30:09.904Z",
+  "updated": "2026-12-11T03:59:57.712Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -22,14 +22,14 @@
       "name": "MFAM1503",
       "points": 0,
       "proj": 181.4,
-      "winProb": 0.71,
+      "winProb": 0.74,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
-      "points": 43,
+      "points": 49.64,
       "proj": 158.09,
-      "winProb": 0.29,
+      "winProb": 0.26,
       "left": 10,
       "pending": [
         "MIN",
@@ -132,7 +132,7 @@
     },
     {
       "name": "Mack Hollins",
-      "points": 1.5
+      "points": 3.4
     },
     {
       "name": "Packers",
@@ -241,13 +241,13 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 3.4,
+      "ap": 5.3,
       "b": "THE TROOP",
       "bp": 0
     },
     {
       "a": "ALL IN",
-      "ap": 43,
+      "ap": 49.64,
       "b": "MFAM1503",
       "bp": 0
     },
@@ -261,13 +261,13 @@
       "a": "FTOWN BOOMS",
       "ap": 0,
       "b": "LOSTVASQUEZ",
-      "bp": 1
+      "bp": 6
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
       "ap": 0,
       "b": "MakeFantsyGreatAgain",
-      "bp": 14.5
+      "bp": 15.3
     },
     {
       "a": "Papi Lou",
