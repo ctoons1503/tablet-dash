@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T02:00:00.916Z",
+  "updated": "2026-12-11T02:30:02.168Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -22,14 +22,14 @@
       "name": "MFAM1503",
       "points": 0,
       "proj": 181.4,
-      "winProb": 0.65,
+      "winProb": 0.69,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
-      "points": 31.2,
+      "points": 31.6,
       "proj": 158.09,
-      "winProb": 0.35,
+      "winProb": 0.31,
       "left": 10,
       "pending": [
         "MIN",
@@ -241,13 +241,13 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 2,
+      "ap": 2.7,
       "b": "THE TROOP",
       "bp": 0
     },
     {
       "a": "ALL IN",
-      "ap": 31.2,
+      "ap": 31.6,
       "b": "MFAM1503",
       "bp": 0
     },
@@ -255,7 +255,7 @@
       "a": "Lemme see ur TDS",
       "ap": 0,
       "b": "JUST WIN BABY !!!",
-      "bp": 3
+      "bp": 5
     },
     {
       "a": "FTOWN BOOMS",
