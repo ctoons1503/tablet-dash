@@ -13,6 +13,10 @@ Full-screen fantasy HUD for the King of the F league. `index.html` reads `league
 
 Tap the preset chip to switch manually. Hold it for a second to go back to auto. Add `?lite=1` to the URL to stop the ring spin on slow tablets.
 
+## Phones
+
+Opening the main link on a phone switches to the phone layout at `/jarvis/` automatically. Add `?tablet=1` to force the tablet layout.
+
 ## Updating league.json
 
 Keep the shape of the current file. Fields the page uses:
