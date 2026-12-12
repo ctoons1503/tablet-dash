@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T18:30:14.509Z",
+  "updated": "2026-12-12T03:11:48.000Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -21,15 +21,15 @@
     "me": {
       "name": "MFAM1503",
       "points": 0,
-      "proj": 178.21,
-      "winProb": 0.7,
+      "proj": 179.51,
+      "winProb": 0.68,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
       "points": 57.54,
-      "proj": 157.88,
-      "winProb": 0.3,
+      "proj": 161.34,
+      "winProb": 0.32,
       "left": 7,
       "pending": [
         "KC",
@@ -117,26 +117,42 @@
   "bench": [
     {
       "name": "CeeDee Lamb",
+      "pos": "WR",
       "points": 0
     },
     {
       "name": "Bryce Young",
+      "pos": "QB",
       "points": 0
     },
     {
       "name": "Pat Freiermuth",
+      "pos": "TE",
       "points": 0
     },
     {
       "name": "Josh Cameron",
+      "pos": "WR",
       "points": 0
     },
     {
       "name": "Packers",
+      "pos": "DEF",
       "points": 0
     }
   ],
-  "injured": [],
+  "injured": [
+    {
+      "name": "Brock Bowers",
+      "pos": "TE",
+      "status": "Q"
+    },
+    {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "status": "Q"
+    }
+  ],
   "standings": [
     {
       "rank": 1,
@@ -275,6 +291,10 @@
   ],
   "next": null,
   "events": [
-    "Week 13 final: MFAM1503 won 220.64 to 142.92."
+    "ALL IN leads 57.54 to 0 after Thursday, but all 10 MFAM1503 starters are still to play.",
+    "Yahoo projects MFAM1503 at 179.51 to 161.34, a 68% win chance.",
+    "ALL IN's 57.54 is the league's top score so far this week, led by the Vikings defense with 24.",
+    "Brock Bowers and CeeDee Lamb are both listed questionable.",
+    "MFAM1503 is the 1 seed at 11-2 and has clinched a playoff spot."
   ]
 }
