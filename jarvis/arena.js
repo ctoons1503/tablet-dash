@@ -1,3 +1,4 @@
+window.ARENA_BASE=(document.currentScript&&document.currentScript.src)||location.href;
 (function(){
 var hero=document.querySelector('#app .hero');
 if(!hero||!document.getElementById('meS')||hero.querySelector('.arena'))return;
@@ -59,7 +60,7 @@ if(document.querySelector('.arena')){var leagueStyle=document.createElement('sty
 (function(){
 var team=document.querySelector('.hero .team:not(.r)');
 if(!team||team.querySelector('.crest'))return;
-var badge=document.createElement('img');badge.className='crest';badge.alt='MFAM1503 Fantasy Football';badge.src='./icon.png';
+var badge=document.createElement('img');badge.className='crest';badge.alt='MFAM1503 Fantasy Football';badge.src=new URL('icon.png',window.ARENA_BASE).href;
 team.prepend(badge);
 var css=document.createElement('style');
 css.textContent='.hero{background:linear-gradient(110deg,#740916,#190d19 44%,#071327 55%,#034069)}.team:not(.r){position:relative;padding-left:45%;--tone:#ff565b}.crest{clip-path:polygon(50% 1%,61% 5%,68% 10%,80% 12%,85% 9%,85% 14%,96% 18%,96% 39%,100% 40%,98% 52%,100% 67%,92% 66%,88% 75%,92% 81%,83% 79%,74% 88%,50% 99%,26% 88%,17% 79%,8% 81%,12% 75%,8% 66%,0 67%,2% 52%,0 40%,4% 39%,4% 18%,15% 14%,15% 9%,20% 12%,32% 10%,39% 5%);position:absolute;width:min(45%,25vh);height:auto;left:23%;top:50%;transform:translate(-50%,-50%);filter:drop-shadow(0 0 12px #ff122599)}#meN{font-size:1.45vw}#meS{font-size:min(6vw,10vh)}#meSub{font-size:1.12vw}@media(orientation:portrait){.team:not(.r){padding:0}.crest{position:static;transform:none;width:65%;height:auto}#meSub,#meN{font-size:2.1vw}}';
@@ -572,7 +573,7 @@ style.textContent=`
 #app .hero #opN,#app .hero #meN,#app .hero #opSub,#app .hero #meSub{font-size:2.1vw}
 }
 `;
-document.head.append(style);badge.id='awayBadge';badge.className='crest';badge.alt='ALL IN';badge.src='./away.png';team.prepend(badge);
+document.head.append(style);badge.id='awayBadge';badge.className='crest';badge.alt='ALL IN';badge.src=new URL('away.png',window.ARENA_BASE).href;team.prepend(badge);
 function update(){badge.hidden=!/^all\s+in$/i.test(n.textContent.trim())}
 new MutationObserver(update).observe(n,{childList:true,characterData:true,subtree:true});update();
 })();
