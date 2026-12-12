@@ -236,7 +236,7 @@
     },
     {
       "rank": 11,
-      "name": "HUNCHO SQUAD!! 🔥💨",
+      "name": "HUNCHO SQUAD!! \ud83d\udd25\ud83d\udca8",
       "w": 4,
       "l": 9,
       "pf": 1996.45,
@@ -277,7 +277,7 @@
       "bp": 6
     },
     {
-      "a": "HUNCHO SQUAD!! 🔥💨",
+      "a": "HUNCHO SQUAD!! \ud83d\udd25\ud83d\udca8",
       "ap": 0,
       "b": "MakeFantsyGreatAgain",
       "bp": 15.3
@@ -296,5 +296,77 @@
     "ALL IN's 57.54 is the league's top score so far this week, led by the Vikings defense with 24.",
     "Brock Bowers and CeeDee Lamb are both listed questionable.",
     "MFAM1503 is the 1 seed at 11-2 and has clinched a playoff spot."
+  ],
+  "opponents": [
+    {
+      "slot": "QB",
+      "name": "Kirk Cousins",
+      "team": "MIN",
+      "points": 23.54,
+      "status": "done"
+    },
+    {
+      "slot": "RB",
+      "name": "Kenneth Walker III",
+      "team": "KC",
+      "points": 0,
+      "status": "yet"
+    },
+    {
+      "slot": "RB",
+      "name": "Dylan Sampson",
+      "team": "CLE",
+      "points": 0,
+      "status": "yet"
+    },
+    {
+      "slot": "WR",
+      "name": "Jameson Williams",
+      "team": "DET",
+      "points": 0,
+      "status": "yet"
+    },
+    {
+      "slot": "WR",
+      "name": "Jordan Addison",
+      "team": "MIN",
+      "points": 10,
+      "status": "done"
+    },
+    {
+      "slot": "TE",
+      "name": "Isaiah Likely",
+      "team": "NYG",
+      "points": 0,
+      "status": "yet"
+    },
+    {
+      "slot": "FLEX",
+      "name": "RJ Harvey",
+      "team": "DEN",
+      "points": 0,
+      "status": "yet"
+    },
+    {
+      "slot": "FLEX",
+      "name": "Tee Higgins",
+      "team": "CIN",
+      "points": 0,
+      "status": "yet"
+    },
+    {
+      "slot": "K",
+      "name": "Drew Stevens",
+      "team": "WSH",
+      "points": 0,
+      "status": "yet"
+    },
+    {
+      "slot": "DEF",
+      "name": "Vikings",
+      "team": "MIN",
+      "points": 24,
+      "status": "done"
+    }
   ]
 }

@@ -23,6 +23,7 @@ Keep the shape of the current file. Fields the page uses:
 - `forcePreset`: `null`, or one of `gameday`, `clutch`, `scout`, `push`
 - `matchup.me` / `matchup.opp`: `name`, `points`, `proj`, `winProb` (0 to 1), `left` (starters yet to play)
 - `roster`: starters, each `slot`, `name`, `team`, `points`, `status` (`done`, `live`, or `yet`)
+- `opponents`: the opponent's starters, same shape as `roster` (feeds the Jarvis opponent and injury pages)
 - `bench`, `injured`: optional lists
 - `standings`: `rank`, `name`, `w`, `l`, `pf`, optional `clinched`
 - `scoreboard`: this week's matchups as `a`, `ap`, `b`, `bp`

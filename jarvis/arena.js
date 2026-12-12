@@ -467,7 +467,7 @@ function draw(){if(page===7){renderPicks();return}
  document.body.style.setProperty('--fire',gold||mode==='VICTORY'?'#ffc861':mode==='LEADING'?'#29efac':mode==='RALLY'?'#ff3448':close||mode==='TIGHT GAME'?'#ff943b':'#ffbc42');
  document.body.style.setProperty('--pulse',close?'3s':playingNow?'8s':'18s');el('mode2').textContent=mode;
  if(mode==='VICTORY'&&lastMode&&lastMode!==mode)celebrate('VICTORY',a.name+'  '+points(a.points)+' • '+points(b.points),false);lastMode=mode;
- const rank=D.standings.find(s=>s.name===a.name),inj=D.injured||[],opp=snapshot?.opponents||[],sorted=arr=>[...arr].sort((x,y)=>y.points-x.points),top=sorted(opp)[0],leaders=sorted(D.roster),remaining=D.roster.filter(p=>p.status!=='done');
+ const rank=D.standings.find(s=>s.name===a.name),inj=D.injured||[],opp=snapshot?.opponents||D.opponents||[],sorted=arr=>[...arr].sort((x,y)=>y.points-x.points),top=sorted(opp)[0],leaders=sorted(D.roster),remaining=D.roster.filter(p=>p.status!=='done');
  intel=['Projected '+(gap>=0?'lead':'deficit')+' of '+Math.abs(gap).toFixed(2)+' points against '+b.name+'.',margin<0?'Need '+(-margin+.01).toFixed(2)+' unanswered points to lead.':a.left+' starters left against '+b.left+' for '+b.name+'.'];
  if(top?.points>0)intel.push('Top opponent scorer: '+top.name+' · '+points(top.points)+' points.');
  if(inj.length)intel.push('Injury list: '+inj.map(p=>p.name||p).join(', '));
