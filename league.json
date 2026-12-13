@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T20:30:28.709Z",
+  "updated": "2026-12-13T20:42:52.124Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -22,23 +22,17 @@
       "name": "MFAM1503",
       "points": 56.1,
       "proj": 181.02,
-      "winProb": 0.45,
-      "left": 10
+      "winProb": 0.47,
+      "left": 6
     },
     "opp": {
       "name": "ALL IN",
       "points": 137.24,
       "proj": 163.7,
-      "winProb": 0.55,
-      "left": 7,
+      "winProb": 0.53,
+      "left": 1,
       "pending": [
-        "KC",
-        "CLE",
-        "DET",
-        "NYG",
-        "DEN",
-        "CIN",
-        "WSH"
+        "NYG"
       ]
     }
   },
@@ -48,21 +42,21 @@
       "name": "Joe Burrow",
       "team": "CIN",
       "points": 27.6,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "RB",
       "name": "Bucky Irving",
       "team": "TB",
       "points": 9.4,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "RB",
       "name": "Jonah Coleman",
       "team": "DEN",
       "points": 4.1,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "WR",
@@ -111,19 +105,19 @@
       "name": "Buccaneers",
       "team": "TB",
       "points": 15,
-      "status": "live"
+      "status": "done"
     }
   ],
   "bench": [
     {
-      "name": "CeeDee Lamb",
-      "pos": "WR",
-      "points": 0
-    },
-    {
       "name": "Bryce Young",
       "pos": "QB",
       "points": 67.54
+    },
+    {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "points": 0
     },
     {
       "name": "Pat Freiermuth",
@@ -249,9 +243,9 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 91.9,
+      "ap": 90.9,
       "b": "THE TROOP",
-      "bp": 116.28
+      "bp": 119.28
     },
     {
       "a": "ALL IN",
@@ -261,37 +255,36 @@
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 130.28,
+      "ap": 141.68,
       "b": "JUST WIN BABY !!!",
-      "bp": 63.1
+      "bp": 66.76
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 73.13,
+      "ap": 74.13,
       "b": "LOSTVASQUEZ",
       "bp": 32.4
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 58.76,
+      "ap": 63.33,
       "b": "MakeFantsyGreatAgain",
-      "bp": 146.3
+      "bp": 151.1
     },
     {
       "a": "Papi Lou",
-      "ap": 65.2,
+      "ap": 76.9,
       "b": "Reason_ACXV",
-      "bp": 95.22
+      "bp": 99.92
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 137.24 to 56.10.",
-    "Yahoo pregame projections: 181.02 to 163.70; MFAM1503 win chance 45%.",
+    "ALL IN leads MFAM1503 137.24 to 56.10 with 6 MFAM1503 starters still to play.",
     "Joe Burrow leads MFAM1503 starters with 27.60 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
-    "MakeFantsyGreatAgain has the league's top score: 146.30.",
-    "NFL game statuses and remaining-player counts retained from previous snapshot; not independently refreshed."
+    "Bench QB Bryce Young has 67.54 points, more than any MFAM1503 starter.",
+    "MakeFantsyGreatAgain has the league's top score this week: 151.10.",
+    "Yahoo projects MFAM1503 181.02 to 163.70; win chance 47%."
   ],
   "opponents": [
     {
@@ -306,21 +299,21 @@
       "name": "Kenneth Walker III",
       "team": "KC",
       "points": 10.6,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "RB",
       "name": "Dylan Sampson",
       "team": "CLE",
       "points": 16.1,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "WR",
       "name": "Jameson Williams",
       "team": "DET",
       "points": 33.2,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "WR",
@@ -341,21 +334,21 @@
       "name": "RJ Harvey",
       "team": "DEN",
       "points": 9.4,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "FLEX",
       "name": "Tee Higgins",
       "team": "CIN",
       "points": 5.4,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "K",
       "name": "Drew Stevens",
       "team": "WSH",
       "points": 5,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "DEF",
