@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T22:22:25.354Z",
+  "updated": "2026-12-13T22:29:45.170Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 92.38,
+      "points": 92.68,
       "proj": 180.98,
-      "winProb": 0.33,
+      "winProb": 0.32,
       "left": 6
     },
     "opp": {
       "name": "ALL IN",
       "points": 161.74,
       "proj": 163.69,
-      "winProb": 0.67,
+      "winProb": 0.68,
       "left": 1,
       "pending": [
         "NYG"
@@ -90,7 +90,7 @@
       "slot": "FLEX",
       "name": "Zach Charbonnet",
       "team": "SEA",
-      "points": 10.9,
+      "points": 11.2,
       "status": "live"
     },
     {
@@ -243,7 +243,7 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 96.6,
+      "ap": 98.3,
       "b": "THE TROOP",
       "bp": 142.68
     },
@@ -251,11 +251,11 @@
       "a": "ALL IN",
       "ap": 161.74,
       "b": "MFAM1503",
-      "bp": 92.38
+      "bp": 92.68
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 167.04,
+      "ap": 168.34,
       "b": "JUST WIN BABY !!!",
       "bp": 92.76
     },
@@ -263,11 +263,11 @@
       "a": "FTOWN BOOMS",
       "ap": 108.46,
       "b": "LOSTVASQUEZ",
-      "bp": 56.82
+      "bp": 59.72
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 93.32,
+      "ap": 95.22,
       "b": "MakeFantsyGreatAgain",
       "bp": 202.94
     },
@@ -280,12 +280,11 @@
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 161.74 to 92.38.",
-    "Yahoo pregame projections: 180.98 to 163.69; MFAM1503 win chance 33%.",
+    "ALL IN leads MFAM1503 161.74 to 92.68.",
+    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 32% win chance.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
     "CeeDee Lamb (Q) on the Yahoo injury watch.",
-    "MakeFantsyGreatAgain has the league's top score: 202.94.",
-    "NFL game statuses and remaining-player counts retained from previous snapshot; not independently refreshed."
+    "MakeFantsyGreatAgain has the league's top score: 202.94."
   ],
   "opponents": [
     {
