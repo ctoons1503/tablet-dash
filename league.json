@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T21:20:45.842Z",
+  "updated": "2026-12-13T21:30:31.318Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,25 +20,19 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 71.38,
+      "points": 76.88,
       "proj": 180.98,
       "winProb": 0.42,
-      "left": 10
+      "left": 6
     },
     "opp": {
       "name": "ALL IN",
-      "points": 149.34,
+      "points": 150.84,
       "proj": 163.69,
       "winProb": 0.58,
-      "left": 7,
+      "left": 1,
       "pending": [
-        "NYG",
-        "KC",
-        "CLE",
-        "DET",
-        "DEN",
-        "CIN",
-        "WSH"
+        "NYG"
       ]
     }
   },
@@ -48,21 +42,21 @@
       "name": "Joe Burrow",
       "team": "CIN",
       "points": 29.68,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "RB",
       "name": "Bucky Irving",
       "team": "TB",
       "points": 9.8,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "RB",
       "name": "Jonah Coleman",
       "team": "DEN",
       "points": 10.9,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "WR",
@@ -76,14 +70,14 @@
       "name": "Tre Tucker",
       "team": "LV",
       "points": 0,
-      "status": "yet"
+      "status": "live"
     },
     {
       "slot": "TE",
       "name": "Brock Bowers",
       "team": "LV",
-      "points": 0,
-      "status": "yet"
+      "points": 2.5,
+      "status": "live"
     },
     {
       "slot": "FLEX",
@@ -97,21 +91,21 @@
       "name": "Zach Charbonnet",
       "team": "SEA",
       "points": 0,
-      "status": "yet"
+      "status": "live"
     },
     {
       "slot": "K",
       "name": "Matt Gay",
       "team": "LV",
-      "points": 0,
-      "status": "yet"
+      "points": 3,
+      "status": "live"
     },
     {
       "slot": "DEF",
       "name": "Buccaneers",
       "team": "TB",
       "points": 21,
-      "status": "live"
+      "status": "done"
     }
   ],
   "bench": [
@@ -249,31 +243,31 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 95.4,
+      "ap": 95.8,
       "b": "THE TROOP",
       "bp": 139.98
     },
     {
       "a": "ALL IN",
-      "ap": 149.34,
+      "ap": 150.84,
       "b": "MFAM1503",
-      "bp": 71.38
+      "bp": 76.88
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 161.34,
+      "ap": 164.74,
       "b": "JUST WIN BABY !!!",
-      "bp": 82.08
+      "bp": 84.46
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 81.51,
+      "ap": 93.41,
       "b": "LOSTVASQUEZ",
-      "bp": 41
+      "bp": 40.8
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 65.52,
+      "ap": 78.52,
       "b": "MakeFantsyGreatAgain",
       "bp": 170.5
     },
@@ -281,15 +275,16 @@
       "a": "Papi Lou",
       "ap": 102,
       "b": "Reason_ACXV",
-      "bp": 126.94
+      "bp": 127.24
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 149.34 to 71.38.",
-    "Yahoo pregame projections: 180.98 to 163.69; MFAM1503 win chance 42%.",
-    "MakeFantsyGreatAgain has the league's top score: 170.50.",
-    "NFL game statuses and remaining-player counts retained from previous snapshot; not independently refreshed."
+    "ALL IN leads MFAM1503 150.84 to 76.88.",
+    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 42% win chance.",
+    "Joe Burrow leads MFAM1503 starters with 29.68 points.",
+    "CeeDee Lamb (Q) on the Yahoo injury watch.",
+    "MakeFantsyGreatAgain has the league's top score: 170.50."
   ],
   "opponents": [
     {
@@ -304,21 +299,21 @@
       "name": "Kenneth Walker III",
       "team": "KC",
       "points": 10.5,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "RB",
       "name": "Dylan Sampson",
       "team": "CLE",
       "points": 16.1,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "WR",
       "name": "Jameson Williams",
       "team": "DET",
       "points": 36.5,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "WR",
@@ -331,29 +326,29 @@
       "slot": "TE",
       "name": "Isaiah Likely",
       "team": "NYG",
-      "points": 0,
-      "status": "yet"
+      "points": 1.5,
+      "status": "live"
     },
     {
       "slot": "FLEX",
       "name": "RJ Harvey",
       "team": "DEN",
       "points": 15.1,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "FLEX",
       "name": "Tee Higgins",
       "team": "CIN",
       "points": 7.6,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "K",
       "name": "Drew Stevens",
       "team": "WSH",
       "points": 6,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "DEF",
