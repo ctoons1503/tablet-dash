@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T19:43:20.268Z",
+  "updated": "2026-12-13T19:59:53.345Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,14 +20,14 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 33.78,
+      "points": 42.34,
       "proj": 180.75,
       "winProb": 0.49,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
-      "points": 108.94,
+      "points": 118.34,
       "proj": 163.74,
       "winProb": 0.51,
       "left": 7,
@@ -47,21 +47,21 @@
       "slot": "QB",
       "name": "Joe Burrow",
       "team": "CIN",
-      "points": 17.38,
+      "points": 23.14,
       "status": "live"
     },
     {
       "slot": "RB",
       "name": "Bucky Irving",
       "team": "TB",
-      "points": 7,
+      "points": 9.4,
       "status": "live"
     },
     {
       "slot": "RB",
       "name": "Jonah Coleman",
       "team": "DEN",
-      "points": 3.4,
+      "points": 3.8,
       "status": "live"
     },
     {
@@ -116,14 +116,14 @@
   ],
   "bench": [
     {
-      "name": "Bryce Young",
-      "pos": "QB",
-      "points": 47.88
-    },
-    {
       "name": "CeeDee Lamb",
       "pos": "WR",
       "points": 0
+    },
+    {
+      "name": "Bryce Young",
+      "pos": "QB",
+      "points": 57.18
     },
     {
       "name": "Pat Freiermuth",
@@ -142,11 +142,6 @@
     }
   ],
   "injured": [
-    {
-      "name": "Brock Bowers",
-      "pos": "TE",
-      "status": "Q"
-    },
     {
       "name": "CeeDee Lamb",
       "pos": "WR",
@@ -254,48 +249,48 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 49.6,
+      "ap": 80.1,
       "b": "THE TROOP",
-      "bp": 61.46
+      "bp": 102.08
     },
     {
       "a": "ALL IN",
-      "ap": 108.94,
+      "ap": 118.34,
       "b": "MFAM1503",
-      "bp": 33.78
+      "bp": 42.34
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 81,
+      "ap": 100.36,
       "b": "JUST WIN BABY !!!",
-      "bp": 43.64
+      "bp": 56.34
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 53.35,
+      "ap": 60.51,
       "b": "LOSTVASQUEZ",
       "bp": 27.3
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 33.85,
+      "ap": 46.3,
       "b": "MakeFantsyGreatAgain",
-      "bp": 95.6
+      "bp": 130.3
     },
     {
       "a": "Papi Lou",
-      "ap": 50.9,
+      "ap": 57.8,
       "b": "Reason_ACXV",
-      "bp": 56.74
+      "bp": 60.94
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 108.94 to 33.78, with 10 MFAM1503 starters still to finish.",
+    "ALL IN leads MFAM1503 118.34 to 42.34.",
     "Yahoo projects MFAM1503 at 180.75 to 163.74, a 49% win chance.",
-    "Joe Burrow leads MFAM1503 starters with 17.38 points.",
-    "Bryce Young has 47.88 points on the bench, more than any MFAM1503 starter.",
-    "ALL IN has the league's top score this week: 108.94."
+    "Joe Burrow leads MFAM1503 starters with 23.14 points.",
+    "CeeDee Lamb (Q) on the Yahoo injury watch.",
+    "MakeFantsyGreatAgain has the league's top score: 130.30."
   ],
   "opponents": [
     {
@@ -309,21 +304,21 @@
       "slot": "RB",
       "name": "Kenneth Walker III",
       "team": "KC",
-      "points": 9.4,
+      "points": 10.1,
       "status": "live"
     },
     {
       "slot": "RB",
       "name": "Dylan Sampson",
       "team": "CLE",
-      "points": 14.2,
+      "points": 15.1,
       "status": "live"
     },
     {
       "slot": "WR",
       "name": "Jameson Williams",
       "team": "DET",
-      "points": 13.2,
+      "points": 21,
       "status": "live"
     },
     {
