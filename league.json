@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T04:43:03.000Z",
+  "updated": "2026-12-13T05:43:10.000Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -22,14 +22,14 @@
       "name": "MFAM1503",
       "points": 0,
       "proj": 180.19,
-      "winProb": 0.68,
+      "winProb": 0.69,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
       "points": 57.54,
-      "proj": 161.64,
-      "winProb": 0.32,
+      "proj": 161.49,
+      "winProb": 0.31,
       "left": 7,
       "pending": [
         "KC",
@@ -292,7 +292,7 @@
   "next": null,
   "events": [
     "ALL IN leads 57.54 to 0, but all 10 MFAM1503 starters are still to play.",
-    "Yahoo projects MFAM1503 at 180.19 to 161.64, a 68% win chance.",
+    "Yahoo projects MFAM1503 at 180.19 to 161.49, a 69% win chance.",
     "ALL IN's 57.54 is the league's top score so far this week, led by the Vikings defense with 24.",
     "Brock Bowers and CeeDee Lamb are both listed questionable.",
     "MFAM1503 is the 1 seed at 11-2 and has clinched a playoff spot."
