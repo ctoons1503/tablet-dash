@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T08:23:36.506Z",
+  "updated": "2026-12-13T10:19:01.062Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -291,11 +291,11 @@
   ],
   "next": null,
   "events": [
-    "ALL IN leads 57.54 to 0, but all 10 MFAM1503 starters are still to play.",
+    "ALL IN 57.54 – MFAM1503 0.00; 10 MFAM1503 starters remaining (game statuses retained).",
     "Yahoo projects MFAM1503 at 180.18 to 161.40, a 69% win chance.",
-    "ALL IN's 57.54 is the league's top score so far this week, led by the Vikings defense with 24.",
-    "Brock Bowers and CeeDee Lamb are both listed questionable.",
-    "MFAM1503 is the 1 seed at 11-2 and has clinched a playoff spot."
+    "Brock Bowers: Q.",
+    "CeeDee Lamb: Q.",
+    "MFAM1503 is ranked 1 at 11-2."
   ],
   "opponents": [
     {
