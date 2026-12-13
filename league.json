@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T21:43:17.875Z",
+  "updated": "2026-12-13T21:59:53.050Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 85.28,
+      "points": 89.08,
       "proj": 180.98,
-      "winProb": 0.51,
+      "winProb": 0.37,
       "left": 6
     },
     "opp": {
       "name": "ALL IN",
-      "points": 150.84,
+      "points": 161.74,
       "proj": 163.69,
-      "winProb": 0.49,
+      "winProb": 0.63,
       "left": 1,
       "pending": [
         "NYG"
@@ -90,14 +90,14 @@
       "slot": "FLEX",
       "name": "Zach Charbonnet",
       "team": "SEA",
-      "points": 8.4,
+      "points": 9.2,
       "status": "live"
     },
     {
       "slot": "K",
       "name": "Matt Gay",
       "team": "LV",
-      "points": 3,
+      "points": 6,
       "status": "live"
     },
     {
@@ -110,14 +110,14 @@
   ],
   "bench": [
     {
-      "name": "Bryce Young",
-      "pos": "QB",
-      "points": 75.18
-    },
-    {
       "name": "CeeDee Lamb",
       "pos": "WR",
       "points": 0
+    },
+    {
+      "name": "Bryce Young",
+      "pos": "QB",
+      "points": 75.18
     },
     {
       "name": "Pat Freiermuth",
@@ -245,46 +245,46 @@
       "a": "TaKing Ws",
       "ap": 95.8,
       "b": "THE TROOP",
-      "bp": 139.98
+      "bp": 142.78
     },
     {
       "a": "ALL IN",
-      "ap": 150.84,
+      "ap": 161.74,
       "b": "MFAM1503",
-      "bp": 85.28
+      "bp": 89.08
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 164.74,
+      "ap": 165.64,
       "b": "JUST WIN BABY !!!",
-      "bp": 84.46
+      "bp": 92.76
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 104.01,
+      "ap": 109.06,
       "b": "LOSTVASQUEZ",
-      "bp": 50.3
+      "bp": 52.96
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 78.52,
+      "ap": 89.52,
       "b": "MakeFantsyGreatAgain",
-      "bp": 171.78
+      "bp": 190.06
     },
     {
       "a": "Papi Lou",
       "ap": 102,
       "b": "Reason_ACXV",
-      "bp": 127.24
+      "bp": 130.04
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 150.84 to 85.28 with 6 MFAM1503 starters still to finish.",
-    "Zach Charbonnet is up 8.4 points since the last sync.",
+    "ALL IN leads MFAM1503 161.74 to 89.08.",
+    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 37% win chance.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "Bench QB Bryce Young has 75.18 points, more than any MFAM1503 starter.",
-    "MakeFantsyGreatAgain has the league's top score: 171.78."
+    "CeeDee Lamb (Q) on the Yahoo injury watch.",
+    "MakeFantsyGreatAgain has the league's top score: 190.06."
   ],
   "opponents": [
     {
@@ -326,7 +326,7 @@
       "slot": "TE",
       "name": "Isaiah Likely",
       "team": "NYG",
-      "points": 1.5,
+      "points": 12.4,
       "status": "live"
     },
     {
