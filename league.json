@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T22:29:45.170Z",
+  "updated": "2026-12-13T22:43:02.935Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,20 +20,18 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 92.68,
+      "points": 92.88,
       "proj": 180.98,
-      "winProb": 0.32,
-      "left": 6
+      "winProb": 0.29,
+      "left": 2
     },
     "opp": {
       "name": "ALL IN",
-      "points": 161.74,
+      "points": 163.54,
       "proj": 163.69,
-      "winProb": 0.68,
-      "left": 1,
-      "pending": [
-        "NYG"
-      ]
+      "winProb": 0.71,
+      "left": 0,
+      "pending": []
     }
   },
   "roster": [
@@ -70,14 +68,14 @@
       "name": "Tre Tucker",
       "team": "LV",
       "points": 0,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "TE",
       "name": "Brock Bowers",
       "team": "LV",
       "points": 4.1,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "FLEX",
@@ -90,15 +88,15 @@
       "slot": "FLEX",
       "name": "Zach Charbonnet",
       "team": "SEA",
-      "points": 11.2,
-      "status": "live"
+      "points": 11.4,
+      "status": "done"
     },
     {
       "slot": "K",
       "name": "Matt Gay",
       "team": "LV",
       "points": 6,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "DEF",
@@ -110,14 +108,14 @@
   ],
   "bench": [
     {
-      "name": "CeeDee Lamb",
-      "pos": "WR",
-      "points": 0
-    },
-    {
       "name": "Bryce Young",
       "pos": "QB",
       "points": 75.18
+    },
+    {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "points": 0
     },
     {
       "name": "Pat Freiermuth",
@@ -172,72 +170,63 @@
       "name": "MakeFantsyGreatAgain",
       "w": 7,
       "l": 6,
-      "pf": 2336.36,
-      "clinched": false
+      "pf": 2336.36
     },
     {
       "rank": 5,
       "name": "LOSTVASQUEZ",
       "w": 7,
       "l": 6,
-      "pf": 2157.12,
-      "clinched": false
+      "pf": 2157.12
     },
     {
       "rank": 6,
       "name": "TaKing Ws",
       "w": 7,
       "l": 6,
-      "pf": 2118.55,
-      "clinched": false
+      "pf": 2118.55
     },
     {
       "rank": 7,
       "name": "ALL IN",
       "w": 6,
       "l": 7,
-      "pf": 2146.51,
-      "clinched": false
+      "pf": 2146.51
     },
     {
       "rank": 8,
       "name": "THE TROOP",
       "w": 6,
       "l": 7,
-      "pf": 2071.4,
-      "clinched": false
+      "pf": 2071.4
     },
     {
       "rank": 9,
       "name": "Papi Lou",
       "w": 5,
       "l": 8,
-      "pf": 2093.2,
-      "clinched": false
+      "pf": 2093.2
     },
     {
       "rank": 10,
       "name": "JUST WIN BABY !!!",
       "w": 4,
       "l": 9,
-      "pf": 2202.37,
-      "clinched": false
+      "pf": 2202.37
     },
     {
       "rank": 11,
       "name": "HUNCHO SQUAD!! 🔥💨",
       "w": 4,
       "l": 9,
-      "pf": 1996.45,
-      "clinched": false
+      "pf": 1996.45
     },
     {
       "rank": 12,
       "name": "FTOWN BOOMS",
       "w": 4,
       "l": 9,
-      "pf": 1761.21,
-      "clinched": false
+      "pf": 1761.21
     }
   ],
   "scoreboard": [
@@ -249,42 +238,42 @@
     },
     {
       "a": "ALL IN",
-      "ap": 161.74,
+      "ap": 163.54,
       "b": "MFAM1503",
-      "bp": 92.68
+      "bp": 92.88
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 168.34,
+      "ap": 169.24,
       "b": "JUST WIN BABY !!!",
       "bp": 92.76
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 108.46,
+      "ap": 117.41,
       "b": "LOSTVASQUEZ",
-      "bp": 59.72
+      "bp": 62.22
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
       "ap": 95.22,
       "b": "MakeFantsyGreatAgain",
-      "bp": 202.94
+      "bp": 207.84
     },
     {
       "a": "Papi Lou",
       "ap": 102,
       "b": "Reason_ACXV",
-      "bp": 131.04
+      "bp": 134.04
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 161.74 to 92.68.",
-    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 32% win chance.",
+    "ALL IN leads MFAM1503 163.54 to 92.88 with Christian Watson and James Cook III still to play.",
+    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 29% win chance.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
-    "MakeFantsyGreatAgain has the league's top score: 202.94."
+    "Bryce Young scored 75.18 on the bench, more than any MFAM1503 starter.",
+    "MakeFantsyGreatAgain has the league's top score: 207.84."
   ],
   "opponents": [
     {
@@ -326,8 +315,8 @@
       "slot": "TE",
       "name": "Isaiah Likely",
       "team": "NYG",
-      "points": 12.4,
-      "status": "live"
+      "points": 14.2,
+      "status": "done"
     },
     {
       "slot": "FLEX",
