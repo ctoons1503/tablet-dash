@@ -49,7 +49,8 @@ async function syncPhone(key){
  if(d.me?.teamId!=='9'||!d.opp?.teamName||!Array.isArray(d.standings)||!Array.isArray(d.scoreboard)||!d.roster?.length||!d.opponents?.length)throw Error('format');
  if(d.espn?.scoreboard)window.arenaV2.board(d.espn.scoreboard);
  localStorage.setItem(keyName,key);saved=key;
- if(!D)await load();
+ window.phoneData=null; await load();
+ if(D && Date.parse(D.updated)>=Date.parse(d.updated)){saved=null;localStorage.removeItem(keyName);link.textContent='Public feed · Import Flaim';return;}
  if(!D)D={league:{name:'King of the F',playoffTeams:6,regSeasonEndWeek:14,phase:'regular_season'},me:{name:d.me.teamName},injured:[]};
  const side=(p,l)=>({name:p.teamName,points:p.points,proj:p.projectedPoints,winProb:p.winProbability,left:l.length});
  window.phoneData=d; if(d.espn)window.refreshPhoneInj?.();D.updated=d.updated;D.league.week=d.week;D.matchup={week:d.week,status:d.status||'in_progress',me:side(d.me,d.roster),opp:side(d.opp,d.opponents)};D.roster=d.roster;D.bench=d.bench;D.standings=d.standings;D.scoreboard=d.scoreboard;RAW=JSON.stringify(D);liveAdjust();renderStatic(D);apply();tick();window.arenaV2.snapshot(d);
@@ -60,6 +61,6 @@ async function syncPhone(key){
 const picker=document.createElement('input');picker.type='file';picker.accept='.json,application/json';picker.hidden=true;document.body.append(picker);
 link.onclick=()=>picker.click();picker.onchange=async()=>{if(picker.files[0])await syncPhone(await picker.files[0].text()).then(games);picker.value=''};
 async function games(){try{if(!D||document.hidden)return;if(window.phoneData){await window.jarvisFeed(window.phoneData);return}const r=await fetch(NFL_URL,{cache:'no-store'});window.arenaV2.board(await r.json())}catch{if(!window.lastBoard)document.querySelector('#phoneLink').title='ESPN unavailable'} }
-syncPhone(saved).then(games);setInterval(()=>{if(!document.hidden)syncPhone(saved)},300000);setInterval(games,60000);
+syncPhone(saved).then(games);setInterval(()=>{if(!document.hidden)syncPhone(saved)},90000);setInterval(games,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncPhone(saved).then(games)});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{scope:'./'});
