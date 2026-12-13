@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T21:30:31.318Z",
+  "updated": "2026-12-13T21:43:17.875Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 76.88,
+      "points": 85.28,
       "proj": 180.98,
-      "winProb": 0.42,
+      "winProb": 0.51,
       "left": 6
     },
     "opp": {
       "name": "ALL IN",
       "points": 150.84,
       "proj": 163.69,
-      "winProb": 0.58,
+      "winProb": 0.49,
       "left": 1,
       "pending": [
         "NYG"
@@ -90,7 +90,7 @@
       "slot": "FLEX",
       "name": "Zach Charbonnet",
       "team": "SEA",
-      "points": 0,
+      "points": 8.4,
       "status": "live"
     },
     {
@@ -110,14 +110,14 @@
   ],
   "bench": [
     {
-      "name": "CeeDee Lamb",
-      "pos": "WR",
-      "points": 0
-    },
-    {
       "name": "Bryce Young",
       "pos": "QB",
       "points": 75.18
+    },
+    {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "points": 0
     },
     {
       "name": "Pat Freiermuth",
@@ -251,7 +251,7 @@
       "a": "ALL IN",
       "ap": 150.84,
       "b": "MFAM1503",
-      "bp": 76.88
+      "bp": 85.28
     },
     {
       "a": "Lemme see ur TDS",
@@ -261,15 +261,15 @@
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 93.41,
+      "ap": 104.01,
       "b": "LOSTVASQUEZ",
-      "bp": 40.8
+      "bp": 50.3
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
       "ap": 78.52,
       "b": "MakeFantsyGreatAgain",
-      "bp": 170.5
+      "bp": 171.78
     },
     {
       "a": "Papi Lou",
@@ -280,11 +280,11 @@
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 150.84 to 76.88.",
-    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 42% win chance.",
+    "ALL IN leads MFAM1503 150.84 to 85.28 with 6 MFAM1503 starters still to finish.",
+    "Zach Charbonnet is up 8.4 points since the last sync.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
-    "MakeFantsyGreatAgain has the league's top score: 170.50."
+    "Bench QB Bryce Young has 75.18 points, more than any MFAM1503 starter.",
+    "MakeFantsyGreatAgain has the league's top score: 171.78."
   ],
   "opponents": [
     {
