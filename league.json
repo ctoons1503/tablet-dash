@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T20:59:52.326Z",
+  "updated": "2026-12-13T21:20:45.842Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 57.78,
-      "proj": 181.02,
-      "winProb": 0.39,
+      "points": 71.38,
+      "proj": 180.98,
+      "winProb": 0.42,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
-      "points": 143.94,
-      "proj": 163.7,
-      "winProb": 0.61,
+      "points": 149.34,
+      "proj": 163.69,
+      "winProb": 0.58,
       "left": 7,
       "pending": [
         "NYG",
@@ -61,7 +61,7 @@
       "slot": "RB",
       "name": "Jonah Coleman",
       "team": "DEN",
-      "points": 4.3,
+      "points": 10.9,
       "status": "live"
     },
     {
@@ -110,7 +110,7 @@
       "slot": "DEF",
       "name": "Buccaneers",
       "team": "TB",
-      "points": 14,
+      "points": 21,
       "status": "live"
     }
   ],
@@ -123,7 +123,7 @@
     {
       "name": "Bryce Young",
       "pos": "QB",
-      "points": 75.38
+      "points": 75.18
     },
     {
       "name": "Pat Freiermuth",
@@ -249,48 +249,47 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 89.9,
+      "ap": 95.4,
       "b": "THE TROOP",
-      "bp": 126.6
+      "bp": 139.98
     },
     {
       "a": "ALL IN",
-      "ap": 143.94,
+      "ap": 149.34,
       "b": "MFAM1503",
-      "bp": 57.78
+      "bp": 71.38
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 161.04,
+      "ap": 161.34,
       "b": "JUST WIN BABY !!!",
-      "bp": 74.04
+      "bp": 82.08
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 79.69,
+      "ap": 81.51,
       "b": "LOSTVASQUEZ",
-      "bp": 35.9
+      "bp": 41
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 68.07,
+      "ap": 65.52,
       "b": "MakeFantsyGreatAgain",
-      "bp": 161.3
+      "bp": 170.5
     },
     {
       "a": "Papi Lou",
       "ap": 102,
       "b": "Reason_ACXV",
-      "bp": 127.94
+      "bp": 126.94
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 143.94 to 57.78.",
-    "Yahoo projects MFAM1503 at 181.02 to 163.70, a 39% win chance.",
-    "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
-    "MakeFantsyGreatAgain has the league's top score: 161.30."
+    "ALL IN leads MFAM1503 149.34 to 71.38.",
+    "Yahoo pregame projections: 180.98 to 163.69; MFAM1503 win chance 42%.",
+    "MakeFantsyGreatAgain has the league's top score: 170.50.",
+    "NFL game statuses and remaining-player counts retained from previous snapshot; not independently refreshed."
   ],
   "opponents": [
     {
@@ -339,7 +338,7 @@
       "slot": "FLEX",
       "name": "RJ Harvey",
       "team": "DEN",
-      "points": 12.7,
+      "points": 15.1,
       "status": "live"
     },
     {
@@ -353,7 +352,7 @@
       "slot": "K",
       "name": "Drew Stevens",
       "team": "WSH",
-      "points": 3,
+      "points": 6,
       "status": "live"
     },
     {
