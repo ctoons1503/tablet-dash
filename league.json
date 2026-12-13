@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T13:15:53.546Z",
+  "updated": "2026-12-13T16:24:17.881Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -21,15 +21,15 @@
     "me": {
       "name": "MFAM1503",
       "points": 0,
-      "proj": 180.19,
-      "winProb": 0.69,
+      "proj": 180.59,
+      "winProb": 0.67,
       "left": 10
     },
     "opp": {
       "name": "ALL IN",
       "points": 57.54,
-      "proj": 161.46,
-      "winProb": 0.31,
+      "proj": 163.57,
+      "winProb": 0.33,
       "left": 7,
       "pending": [
         "KC",
@@ -292,7 +292,7 @@
   "next": null,
   "events": [
     "ALL IN 57.54 – MFAM1503 0.00; 10 MFAM1503 starters remaining (game statuses retained).",
-    "Yahoo projects MFAM1503 at 180.19 to 161.46, a 69% win chance.",
+    "Yahoo projects MFAM1503 at 180.59 to 163.57, a 67% win chance.",
     "Brock Bowers: Q.",
     "CeeDee Lamb: Q.",
     "MFAM1503 is ranked 1 at 11-2."
