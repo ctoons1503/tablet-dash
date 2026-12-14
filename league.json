@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T03:59:55.929Z",
+  "updated": "2026-12-14T04:24:20.525Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 165.88,
+      "points": 170.68,
       "proj": 180.94,
-      "winProb": 0.65,
+      "winProb": 0.76,
       "left": 2
     },
     "opp": {
       "name": "ALL IN",
       "points": 168.94,
       "proj": 163.69,
-      "winProb": 0.35,
+      "winProb": 0.24,
       "left": 0,
       "pending": []
     }
@@ -60,7 +60,7 @@
       "slot": "WR",
       "name": "Christian Watson",
       "team": "GB",
-      "points": 15.1,
+      "points": 16.8,
       "status": "live"
     },
     {
@@ -81,7 +81,7 @@
       "slot": "FLEX",
       "name": "James Cook III",
       "team": "BUF",
-      "points": 23.3,
+      "points": 26.4,
       "status": "live"
     },
     {
@@ -130,7 +130,7 @@
     {
       "name": "Packers",
       "pos": "DEF",
-      "points": 10
+      "points": 9
     }
   ],
   "injured": [
@@ -249,40 +249,37 @@
       "a": "ALL IN",
       "ap": 168.94,
       "b": "MFAM1503",
-      "bp": 165.88
+      "bp": 170.68
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 189.94,
+      "ap": 199.94,
       "b": "JUST WIN BABY !!!",
-      "bp": 115.26
+      "bp": 112.56
     },
     {
       "a": "FTOWN BOOMS",
       "ap": 129.16,
       "b": "LOSTVASQUEZ",
-      "bp": 147.16
+      "bp": 148.76
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 138.02,
+      "ap": 140.42,
       "b": "MakeFantsyGreatAgain",
       "bp": 216.98
     },
     {
       "a": "Papi Lou",
-      "ap": 148.96,
+      "ap": 164.08,
       "b": "Reason_ACXV",
       "bp": 144.64
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 168.94 to 165.88.",
-    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 65% win chance.",
-    "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
-    "MakeFantsyGreatAgain has the league's top score: 216.98."
+    "MFAM1503 170.68 vs ALL IN 168.94 (Yahoo).",
+    "NFL game statuses and remaining-player counts retained from previous snapshot; not independently refreshed."
   ],
   "opponents": [
     {
