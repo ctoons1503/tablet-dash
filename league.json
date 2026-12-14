@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T00:59:52.904Z",
+  "updated": "2026-12-14T01:17:15.500Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -21,7 +21,7 @@
     "me": {
       "name": "MFAM1503",
       "points": 127.48,
-      "proj": 180.98,
+      "proj": 180.94,
       "winProb": 0.37,
       "left": 2
     },
@@ -278,11 +278,9 @@
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 168.94 to 127.48.",
-    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 37% win chance.",
-    "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
-    "MakeFantsyGreatAgain has the league's top score: 216.98."
+    "MFAM1503 127.48 vs ALL IN 168.94.",
+    "Yahoo win chance: 37%.",
+    "NFL game statuses and remaining counts retained from prior snapshot, not independently refreshed."
   ],
   "opponents": [
     {
@@ -344,7 +342,7 @@
     {
       "slot": "K",
       "name": "Drew Stevens",
-      "team": "WSH",
+      "team": "WAS",
       "points": 6,
       "status": "done"
     },
