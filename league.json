@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T03:29:50.758Z",
+  "updated": "2026-12-14T03:43:08.000Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 150.38,
+      "points": 150.88,
       "proj": 180.94,
-      "winProb": 0.35,
-      "left": 2
+      "winProb": 0.32,
+      "left": 0
     },
     "opp": {
       "name": "ALL IN",
       "points": 168.94,
       "proj": 163.69,
-      "winProb": 0.65,
+      "winProb": 0.68,
       "left": 0,
       "pending": []
     }
@@ -61,7 +61,7 @@
       "name": "Christian Watson",
       "team": "GB",
       "points": 11.2,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "WR",
@@ -81,8 +81,8 @@
       "slot": "FLEX",
       "name": "James Cook III",
       "team": "BUF",
-      "points": 11.7,
-      "status": "live"
+      "points": 12.2,
+      "status": "done"
     },
     {
       "slot": "FLEX",
@@ -108,14 +108,19 @@
   ],
   "bench": [
     {
-      "name": "CeeDee Lamb",
-      "pos": "WR",
-      "points": 0
-    },
-    {
       "name": "Bryce Young",
       "pos": "QB",
       "points": 75.18
+    },
+    {
+      "name": "Packers",
+      "pos": "DEF",
+      "points": 11
+    },
+    {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "points": 0
     },
     {
       "name": "Pat Freiermuth",
@@ -126,11 +131,6 @@
       "name": "Josh Cameron",
       "pos": "WR",
       "points": 0
-    },
-    {
-      "name": "Packers",
-      "pos": "DEF",
-      "points": 14
     }
   ],
   "injured": [
@@ -170,78 +170,69 @@
       "name": "MakeFantsyGreatAgain",
       "w": 7,
       "l": 6,
-      "pf": 2336.36,
-      "clinched": false
+      "pf": 2336.36
     },
     {
       "rank": 5,
       "name": "LOSTVASQUEZ",
       "w": 7,
       "l": 6,
-      "pf": 2157.12,
-      "clinched": false
+      "pf": 2157.12
     },
     {
       "rank": 6,
       "name": "TaKing Ws",
       "w": 7,
       "l": 6,
-      "pf": 2118.55,
-      "clinched": false
+      "pf": 2118.55
     },
     {
       "rank": 7,
       "name": "ALL IN",
       "w": 6,
       "l": 7,
-      "pf": 2146.51,
-      "clinched": false
+      "pf": 2146.51
     },
     {
       "rank": 8,
       "name": "THE TROOP",
       "w": 6,
       "l": 7,
-      "pf": 2071.4,
-      "clinched": false
+      "pf": 2071.4
     },
     {
       "rank": 9,
       "name": "Papi Lou",
       "w": 5,
       "l": 8,
-      "pf": 2093.2,
-      "clinched": false
+      "pf": 2093.2
     },
     {
       "rank": 10,
       "name": "JUST WIN BABY !!!",
       "w": 4,
       "l": 9,
-      "pf": 2202.37,
-      "clinched": false
+      "pf": 2202.37
     },
     {
       "rank": 11,
       "name": "HUNCHO SQUAD!! 🔥💨",
       "w": 4,
       "l": 9,
-      "pf": 1996.45,
-      "clinched": false
+      "pf": 1996.45
     },
     {
       "rank": 12,
       "name": "FTOWN BOOMS",
       "w": 4,
       "l": 9,
-      "pf": 1761.21,
-      "clinched": false
+      "pf": 1761.21
     }
   ],
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 112.8,
+      "ap": 120.7,
       "b": "THE TROOP",
       "bp": 204.58
     },
@@ -249,7 +240,7 @@
       "a": "ALL IN",
       "ap": 168.94,
       "b": "MFAM1503",
-      "bp": 150.38
+      "bp": 150.88
     },
     {
       "a": "Lemme see ur TDS",
@@ -265,23 +256,23 @@
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 136.62,
+      "ap": 138.02,
       "b": "MakeFantsyGreatAgain",
       "bp": 216.98
     },
     {
       "a": "Papi Lou",
-      "ap": 138.44,
+      "ap": 147.96,
       "b": "Reason_ACXV",
       "bp": 144.64
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 168.94 to 150.38.",
-    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 35% win chance.",
+    "ALL IN leads MFAM1503 168.94 to 150.88.",
+    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 32% win chance.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
+    "Bryce Young scored 75.18 on the bench, more than any MFAM1503 starter.",
     "MakeFantsyGreatAgain has the league's top score: 216.98."
   ],
   "opponents": [
