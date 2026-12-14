@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T04:43:14.995Z",
+  "updated": "2026-12-14T04:59:52.548Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -22,14 +22,14 @@
       "name": "MFAM1503",
       "points": 170.98,
       "proj": 180.94,
-      "winProb": 0.91,
+      "winProb": 1,
       "left": 0
     },
     "opp": {
       "name": "ALL IN",
       "points": 168.94,
       "proj": 163.69,
-      "winProb": 0.09,
+      "winProb": 0,
       "left": 0,
       "pending": []
     }
@@ -108,19 +108,14 @@
   ],
   "bench": [
     {
-      "name": "Bryce Young",
-      "pos": "QB",
-      "points": 75.18
-    },
-    {
-      "name": "Packers",
-      "pos": "DEF",
-      "points": 7
-    },
-    {
       "name": "CeeDee Lamb",
       "pos": "WR",
       "points": 0
+    },
+    {
+      "name": "Bryce Young",
+      "pos": "QB",
+      "points": 75.18
     },
     {
       "name": "Pat Freiermuth",
@@ -131,6 +126,11 @@
       "name": "Josh Cameron",
       "pos": "WR",
       "points": 0
+    },
+    {
+      "name": "Packers",
+      "pos": "DEF",
+      "points": 7
     }
   ],
   "injured": [
@@ -279,9 +279,9 @@
   "next": null,
   "events": [
     "MFAM1503 leads ALL IN 170.98 to 168.94.",
-    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 91% win chance.",
+    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 100% win chance.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "Bryce Young scored 75.18 on the bench, more than any MFAM1503 starter.",
+    "CeeDee Lamb (Q) on the Yahoo injury watch.",
     "MakeFantsyGreatAgain has the league's top score: 216.98."
   ],
   "opponents": [
