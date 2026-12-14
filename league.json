@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T23:59:53.026Z",
+  "updated": "2026-12-14T00:29:44.465Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 123.18,
+      "points": 127.48,
       "proj": 180.98,
-      "winProb": 0.38,
-      "left": 6
+      "winProb": 0.37,
+      "left": 3
     },
     "opp": {
       "name": "ALL IN",
-      "points": 167.34,
+      "points": 168.94,
       "proj": 163.69,
-      "winProb": 0.62,
+      "winProb": 0.63,
       "left": 1,
       "pending": [
         "NYG"
@@ -69,15 +69,15 @@
       "slot": "WR",
       "name": "Tre Tucker",
       "team": "LV",
-      "points": 15.4,
-      "status": "live"
+      "points": 19.7,
+      "status": "done"
     },
     {
       "slot": "TE",
       "name": "Brock Bowers",
       "team": "LV",
       "points": 8.5,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "FLEX",
@@ -98,7 +98,7 @@
       "name": "Matt Gay",
       "team": "LV",
       "points": 11,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "DEF",
@@ -249,9 +249,9 @@
     },
     {
       "a": "ALL IN",
-      "ap": 167.34,
+      "ap": 168.94,
       "b": "MFAM1503",
-      "bp": 123.18
+      "bp": 127.48
     },
     {
       "a": "Lemme see ur TDS",
@@ -261,30 +261,30 @@
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 125.66,
+      "ap": 129.16,
       "b": "LOSTVASQUEZ",
-      "bp": 127.26
+      "bp": 127.46
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 107.12,
+      "ap": 132.62,
       "b": "MakeFantsyGreatAgain",
-      "bp": 215.84
+      "bp": 216.98
     },
     {
       "a": "Papi Lou",
       "ap": 102,
       "b": "Reason_ACXV",
-      "bp": 133.94
+      "bp": 135.94
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 167.34 to 123.18.",
-    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 38% win chance.",
+    "ALL IN leads MFAM1503 168.94 to 127.48.",
+    "Yahoo projects MFAM1503 at 180.98 to 163.69, a 37% win chance.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
     "CeeDee Lamb (Q) on the Yahoo injury watch.",
-    "MakeFantsyGreatAgain has the league's top score: 215.84."
+    "MakeFantsyGreatAgain has the league's top score: 216.98."
   ],
   "opponents": [
     {
@@ -326,7 +326,7 @@
       "slot": "TE",
       "name": "Isaiah Likely",
       "team": "NYG",
-      "points": 18,
+      "points": 19.6,
       "status": "live"
     },
     {
