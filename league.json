@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T02:59:48.856Z",
+  "updated": "2026-12-14T03:29:50.758Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 142.48,
+      "points": 150.38,
       "proj": 180.94,
-      "winProb": 0.28,
+      "winProb": 0.35,
       "left": 2
     },
     "opp": {
       "name": "ALL IN",
       "points": 168.94,
       "proj": 163.69,
-      "winProb": 0.72,
+      "winProb": 0.65,
       "left": 0,
       "pending": []
     }
@@ -60,7 +60,7 @@
       "slot": "WR",
       "name": "Christian Watson",
       "team": "GB",
-      "points": 3.3,
+      "points": 11.2,
       "status": "live"
     },
     {
@@ -241,7 +241,7 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 110.3,
+      "ap": 112.8,
       "b": "THE TROOP",
       "bp": 204.58
     },
@@ -249,19 +249,19 @@
       "a": "ALL IN",
       "ap": 168.94,
       "b": "MFAM1503",
-      "bp": 142.48
+      "bp": 150.38
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 188.34,
+      "ap": 189.94,
       "b": "JUST WIN BABY !!!",
-      "bp": 108.76
+      "bp": 110.66
     },
     {
       "a": "FTOWN BOOMS",
       "ap": 129.16,
       "b": "LOSTVASQUEZ",
-      "bp": 143.56
+      "bp": 147.16
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
@@ -271,15 +271,15 @@
     },
     {
       "a": "Papi Lou",
-      "ap": 135,
+      "ap": 138.44,
       "b": "Reason_ACXV",
       "bp": 144.64
     }
   ],
   "next": null,
   "events": [
-    "ALL IN leads MFAM1503 168.94 to 142.48.",
-    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 28% win chance.",
+    "ALL IN leads MFAM1503 168.94 to 150.38.",
+    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 35% win chance.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
     "CeeDee Lamb (Q) on the Yahoo injury watch.",
     "MakeFantsyGreatAgain has the league's top score: 216.98."
