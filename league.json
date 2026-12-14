@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T07:20:29-00:00",
+  "updated": "2026-12-14T08:25:05.964Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -21,14 +21,14 @@
     "me": {
       "name": "MFAM1503",
       "points": 170.98,
-      "proj": 180.94,
+      "proj": 181.23,
       "winProb": 1,
       "left": 0
     },
     "opp": {
       "name": "ALL IN",
       "points": 168.94,
-      "proj": 163.69,
+      "proj": 163.8,
       "winProb": 0,
       "left": 0,
       "pending": []
@@ -279,9 +279,9 @@
   "next": null,
   "events": [
     "MFAM1503 leads ALL IN 170.98 to 168.94.",
-    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 100% win chance.",
+    "Yahoo pregame projections: MFAM1503 181.23, ALL IN 163.80; Yahoo win probability 100%.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
+    "CeeDee Lamb (Q): prior injury designation, not independently refreshed.",
     "MakeFantsyGreatAgain has the league's top score: 216.98.",
     "Yahoo matchup totals, all six scoreboard pairings, 12 standings and both Week 14 starting lineups and MFAM bench points reverified; NFL game statuses, remaining-player counts, NFL team affiliations and injury watch retained from prior snapshot, not independently refreshed. Unconfirmed playoff clinches remain unmarked. Yahoo still reports matchup in progress."
   ],
