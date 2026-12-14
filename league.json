@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T01:17:15.500Z",
+  "updated": "2026-12-14T01:29:53.222Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -22,14 +22,14 @@
       "name": "MFAM1503",
       "points": 127.48,
       "proj": 180.94,
-      "winProb": 0.37,
+      "winProb": 0.35,
       "left": 2
     },
     "opp": {
       "name": "ALL IN",
       "points": 168.94,
       "proj": 163.69,
-      "winProb": 0.63,
+      "winProb": 0.65,
       "left": 0,
       "pending": []
     }
@@ -61,7 +61,7 @@
       "name": "Christian Watson",
       "team": "GB",
       "points": 0,
-      "status": "yet"
+      "status": "live"
     },
     {
       "slot": "WR",
@@ -82,7 +82,7 @@
       "name": "James Cook III",
       "team": "BUF",
       "points": 0,
-      "status": "yet"
+      "status": "live"
     },
     {
       "slot": "FLEX",
@@ -130,7 +130,7 @@
     {
       "name": "Packers",
       "pos": "DEF",
-      "points": 0
+      "points": 13
     }
   ],
   "injured": [
@@ -241,7 +241,7 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 106.1,
+      "ap": 102.3,
       "b": "THE TROOP",
       "bp": 204.58
     },
@@ -255,7 +255,7 @@
       "a": "Lemme see ur TDS",
       "ap": 174.54,
       "b": "JUST WIN BABY !!!",
-      "bp": 95.46
+      "bp": 105.86
     },
     {
       "a": "FTOWN BOOMS",
@@ -273,14 +273,16 @@
       "a": "Papi Lou",
       "ap": 102,
       "b": "Reason_ACXV",
-      "bp": 135.94
+      "bp": 138.74
     }
   ],
   "next": null,
   "events": [
-    "MFAM1503 127.48 vs ALL IN 168.94.",
-    "Yahoo win chance: 37%.",
-    "NFL game statuses and remaining counts retained from prior snapshot, not independently refreshed."
+    "ALL IN leads MFAM1503 168.94 to 127.48.",
+    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 35% win chance.",
+    "Joe Burrow leads MFAM1503 starters with 29.68 points.",
+    "CeeDee Lamb (Q) on the Yahoo injury watch.",
+    "MakeFantsyGreatAgain has the league's top score: 216.98."
   ],
   "opponents": [
     {
@@ -342,7 +344,7 @@
     {
       "slot": "K",
       "name": "Drew Stevens",
-      "team": "WAS",
+      "team": "WSH",
       "points": 6,
       "status": "done"
     },
