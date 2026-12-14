@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T04:24:20.525Z",
+  "updated": "2026-12-14T04:29:53.579Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -20,16 +20,16 @@
     "status": "in_progress",
     "me": {
       "name": "MFAM1503",
-      "points": 170.68,
+      "points": 170.98,
       "proj": 180.94,
-      "winProb": 0.76,
+      "winProb": 0.78,
       "left": 2
     },
     "opp": {
       "name": "ALL IN",
       "points": 168.94,
       "proj": 163.69,
-      "winProb": 0.24,
+      "winProb": 0.22,
       "left": 0,
       "pending": []
     }
@@ -81,7 +81,7 @@
       "slot": "FLEX",
       "name": "James Cook III",
       "team": "BUF",
-      "points": 26.4,
+      "points": 26.7,
       "status": "live"
     },
     {
@@ -241,7 +241,7 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 120.7,
+      "ap": 123.2,
       "b": "THE TROOP",
       "bp": 204.58
     },
@@ -249,7 +249,7 @@
       "a": "ALL IN",
       "ap": 168.94,
       "b": "MFAM1503",
-      "bp": 170.68
+      "bp": 170.98
     },
     {
       "a": "Lemme see ur TDS",
@@ -271,15 +271,18 @@
     },
     {
       "a": "Papi Lou",
-      "ap": 164.08,
+      "ap": 167.18,
       "b": "Reason_ACXV",
       "bp": 144.64
     }
   ],
   "next": null,
   "events": [
-    "MFAM1503 170.68 vs ALL IN 168.94 (Yahoo).",
-    "NFL game statuses and remaining-player counts retained from previous snapshot; not independently refreshed."
+    "MFAM1503 leads ALL IN 170.98 to 168.94.",
+    "Yahoo projects MFAM1503 at 180.94 to 163.69, a 78% win chance.",
+    "Joe Burrow leads MFAM1503 starters with 29.68 points.",
+    "CeeDee Lamb (Q) on the Yahoo injury watch.",
+    "MakeFantsyGreatAgain has the league's top score: 216.98."
   ],
   "opponents": [
     {
