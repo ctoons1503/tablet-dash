@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T00:29:44.465Z",
+  "updated": "2026-12-14T00:43:01.033Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -23,17 +23,15 @@
       "points": 127.48,
       "proj": 180.98,
       "winProb": 0.37,
-      "left": 3
+      "left": 2
     },
     "opp": {
       "name": "ALL IN",
       "points": 168.94,
       "proj": 163.69,
       "winProb": 0.63,
-      "left": 1,
-      "pending": [
-        "NYG"
-      ]
+      "left": 0,
+      "pending": []
     }
   },
   "roster": [
@@ -91,7 +89,7 @@
       "name": "Zach Charbonnet",
       "team": "SEA",
       "points": 16.9,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "K",
@@ -110,14 +108,14 @@
   ],
   "bench": [
     {
-      "name": "CeeDee Lamb",
-      "pos": "WR",
-      "points": 0
-    },
-    {
       "name": "Bryce Young",
       "pos": "QB",
       "points": 75.18
+    },
+    {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "points": 0
     },
     {
       "name": "Pat Freiermuth",
@@ -283,7 +281,7 @@
     "ALL IN leads MFAM1503 168.94 to 127.48.",
     "Yahoo projects MFAM1503 at 180.98 to 163.69, a 37% win chance.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q) on the Yahoo injury watch.",
+    "Bryce Young scored 75.18 on the bench, more than any MFAM1503 starter.",
     "MakeFantsyGreatAgain has the league's top score: 216.98."
   ],
   "opponents": [
@@ -327,7 +325,7 @@
       "name": "Isaiah Likely",
       "team": "NYG",
       "points": 19.6,
-      "status": "live"
+      "status": "done"
     },
     {
       "slot": "FLEX",
