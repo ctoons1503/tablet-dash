@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T03:30:00Z",
+  "updated": "2026-12-15T04:00:00Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -125,7 +125,7 @@
     {
       "name": "Josh Cameron",
       "pos": "WR",
-      "points": 8.5
+      "points": 9.9
     },
     {
       "name": "Packers",
@@ -241,7 +241,7 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 144.14,
+      "ap": 150.5,
       "b": "THE TROOP",
       "bp": 204.58
     },
@@ -253,15 +253,15 @@
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 205.94,
+      "ap": 206.94,
       "b": "JUST WIN BABY !!!",
-      "bp": 136.56
+      "bp": 144.66
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 143.16,
+      "ap": 146.26,
       "b": "LOSTVASQUEZ",
-      "bp": 156.76
+      "bp": 161.76
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
