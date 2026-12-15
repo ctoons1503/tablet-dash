@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T07:24:29.319Z",
+  "updated": "2026-12-15T08:00:00Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -17,7 +17,7 @@
   "forcePreset": null,
   "matchup": {
     "week": 14,
-    "status": "in_progress",
+    "status": "final",
     "me": {
       "name": "MFAM1503",
       "points": 170.98,
@@ -144,97 +144,97 @@
     {
       "rank": 1,
       "name": "MFAM1503",
-      "w": 11,
+      "w": 12,
       "l": 2,
-      "pf": 2685.26,
+      "pf": 2856.24,
       "clinched": true
     },
     {
       "rank": 2,
       "name": "Reason_ACXV",
       "w": 9,
-      "l": 4,
-      "pf": 2333.97,
+      "l": 5,
+      "pf": 2481.86,
       "clinched": true
     },
     {
       "rank": 3,
       "name": "Lemme see ur TDS",
-      "w": 8,
+      "w": 9,
       "l": 5,
-      "pf": 2205.87,
+      "pf": 2412.81,
       "clinched": true
     },
     {
       "rank": 4,
       "name": "MakeFantsyGreatAgain",
-      "w": 7,
+      "w": 8,
       "l": 6,
-      "pf": 2336.36,
-      "clinched": false
+      "pf": 2553.34,
+      "clinched": true
     },
     {
       "rank": 5,
       "name": "LOSTVASQUEZ",
-      "w": 7,
+      "w": 8,
       "l": 6,
-      "pf": 2157.12,
-      "clinched": false
+      "pf": 2318.88,
+      "clinched": true
     },
     {
       "rank": 6,
-      "name": "TaKing Ws",
+      "name": "THE TROOP",
       "w": 7,
-      "l": 6,
-      "pf": 2118.55,
-      "clinched": false
+      "l": 7,
+      "pf": 2275.98,
+      "clinched": true
     },
     {
       "rank": 7,
-      "name": "ALL IN",
-      "w": 6,
+      "name": "TaKing Ws",
+      "w": 7,
       "l": 7,
-      "pf": 2146.51,
+      "pf": 2268.85,
       "clinched": false
     },
     {
       "rank": 8,
-      "name": "THE TROOP",
+      "name": "ALL IN",
       "w": 6,
-      "l": 7,
-      "pf": 2071.4,
+      "l": 8,
+      "pf": 2315.45,
       "clinched": false
     },
     {
       "rank": 9,
       "name": "Papi Lou",
-      "w": 5,
+      "w": 6,
       "l": 8,
-      "pf": 2093.2,
+      "pf": 2265.34,
       "clinched": false
     },
     {
       "rank": 10,
       "name": "JUST WIN BABY !!!",
       "w": 4,
-      "l": 9,
-      "pf": 2202.37,
+      "l": 10,
+      "pf": 2348.13,
       "clinched": false
     },
     {
       "rank": 11,
       "name": "HUNCHO SQUAD!! 🔥💨",
       "w": 4,
-      "l": 9,
-      "pf": 1996.45,
+      "l": 10,
+      "pf": 2147.87,
       "clinched": false
     },
     {
       "rank": 12,
       "name": "FTOWN BOOMS",
       "w": 4,
-      "l": 9,
-      "pf": 1761.21,
+      "l": 10,
+      "pf": 1907.47,
       "clinched": false
     }
   ],
@@ -278,10 +278,11 @@
   ],
   "next": null,
   "events": [
-    "MFAM1503 leads ALL IN 170.98 to 168.94. Yahoo has not marked it final.",
-    "All six Week 14 matchup totals, standings, both starting lineups and MFAM1503 bench refreshed; starting lineup totals reconcile.",
-    "NFL game statuses, remaining counts, team affiliations and injury designations retained from prior snapshot; not independently refreshed.",
-    "Week 15 pairings not verified; standings clinched flags reflect confirmed Yahoo playoff qualification only."
+    "Official Yahoo final: MFAM1503 defeated ALL IN 170.98 to 168.94.",
+    "MFAM1503 finishes 12–2 as the No. 1 seed.",
+    "THE TROOP secured the sixth playoff spot.",
+    "Yahoo’s published Week 15 matchups do not include MFAM1503. No next opponent is confirmed.",
+    "Any previous injury designation shown is historical."
   ],
   "opponents": [
     {
