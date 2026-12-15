@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T08:00:00Z",
+  "updated": "2026-12-15T08:23:50.869Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -279,10 +279,11 @@
   "next": null,
   "events": [
     "Official Yahoo final: MFAM1503 defeated ALL IN 170.98 to 168.94.",
-    "MFAM1503 finishes 12–2 as the No. 1 seed.",
+    "MFAM1503 finishes 12–2 as the No. 1 seed. Week 15 playoff bye confirmed; no opponent or score exists for the bye.",
     "THE TROOP secured the sixth playoff spot.",
-    "Yahoo’s published Week 15 matchups do not include MFAM1503. No next opponent is confirmed.",
-    "Any previous injury designation shown is historical."
+    "Week 15 Yahoo scoreboard: Lemme see ur TDS 0 vs THE TROOP 0; FTOWN BOOMS 0 vs Papi Lou 0; HUNCHO SQUAD!! 🔥💨 0 vs JUST WIN BABY !!! 0; LOSTVASQUEZ 0 vs MakeFantsyGreatAgain 0.",
+    "Main score and roster panels intentionally show final Week 14 results because the UI requires two scored teams; Week 15 scores are in these events.",
+    "Partial coverage: NFL team affiliations and injury designations are historical, not refreshed; Week 15 NFL game statuses and remaining counts unknown."
   ],
   "opponents": [
     {
