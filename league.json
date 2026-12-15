@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T00:43:10Z",
+  "updated": "2026-12-15T03:00:00Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -120,12 +120,12 @@
     {
       "name": "Pat Freiermuth",
       "pos": "TE",
-      "points": 0
+      "points": 9.2
     },
     {
       "name": "Josh Cameron",
       "pos": "WR",
-      "points": 0
+      "points": 3.4
     },
     {
       "name": "Packers",
@@ -241,7 +241,7 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 132.1,
+      "ap": 133.78,
       "b": "THE TROOP",
       "bp": 204.58
     },
@@ -253,15 +253,15 @@
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 202.94,
+      "ap": 203.94,
       "b": "JUST WIN BABY !!!",
-      "bp": 128.76
+      "bp": 129.36
     },
     {
       "a": "FTOWN BOOMS",
       "ap": 140.56,
       "b": "LOSTVASQUEZ",
-      "bp": 157.76
+      "bp": 154.76
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
@@ -281,9 +281,9 @@
     "MFAM1503 leads ALL IN 170.98 to 168.94.",
     "Yahoo pregame projections: MFAM1503 181.23, ALL IN 163.80; Yahoo win probability 100%.",
     "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb (Q): prior injury designation, not independently refreshed.",
+    "CeeDee Lamb was on a Week 14 bye. Previous injury designation has not been refreshed.",
     "MakeFantsyGreatAgain has the league's top score: 216.98.",
-    "Partial coverage: Yahoo matchup totals, all six scoreboard pairings, 12 standings, both Week 14 starting lineups and MFAM bench points reverified; both starting lineups reconcile with matchup totals. NFL game statuses, remaining-player counts, NFL team affiliations and injury watch retained from prior snapshot, not independently refreshed. Unconfirmed playoff clinches remain unmarked. Yahoo still reports matchup in progress."
+    "Both Week 14 starting lineups are done and reconcile to Yahoo totals. Yahoo still reports the matchup in progress. No Week 15 pairings were available."
   ],
   "opponents": [
     {
