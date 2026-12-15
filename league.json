@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T03:00:00Z",
+  "updated": "2026-12-15T03:25:21.345Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -125,7 +125,7 @@
     {
       "name": "Josh Cameron",
       "pos": "WR",
-      "points": 3.4
+      "points": 8.5
     },
     {
       "name": "Packers",
@@ -241,7 +241,7 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 133.78,
+      "ap": 144.14,
       "b": "THE TROOP",
       "bp": 204.58
     },
@@ -253,19 +253,19 @@
     },
     {
       "a": "Lemme see ur TDS",
-      "ap": 203.94,
+      "ap": 205.94,
       "b": "JUST WIN BABY !!!",
-      "bp": 129.36
+      "bp": 135.26
     },
     {
       "a": "FTOWN BOOMS",
-      "ap": 140.56,
+      "ap": 143.16,
       "b": "LOSTVASQUEZ",
-      "bp": 154.76
+      "bp": 156.76
     },
     {
       "a": "HUNCHO SQUAD!! 🔥💨",
-      "ap": 146.42,
+      "ap": 151.42,
       "b": "MakeFantsyGreatAgain",
       "bp": 216.98
     },
@@ -273,17 +273,16 @@
       "a": "Papi Lou",
       "ap": 172.14,
       "b": "Reason_ACXV",
-      "bp": 146.54
+      "bp": 147.89
     }
   ],
   "next": null,
   "events": [
     "MFAM1503 leads ALL IN 170.98 to 168.94.",
-    "Yahoo pregame projections: MFAM1503 181.23, ALL IN 163.80; Yahoo win probability 100%.",
-    "Joe Burrow leads MFAM1503 starters with 29.68 points.",
-    "CeeDee Lamb was on a Week 14 bye. Previous injury designation has not been refreshed.",
-    "MakeFantsyGreatAgain has the league's top score: 216.98.",
-    "Both Week 14 starting lineups are done and reconcile to Yahoo totals. Yahoo still reports the matchup in progress. No Week 15 pairings were available."
+    "Yahoo win probability 100%. Week 14 in_progress.",
+    "roster verified; sum 170.98 vs Yahoo 170.98.",
+    "opponents verified; sum 168.94 vs Yahoo 168.94.",
+    "Partial coverage: NFL game statuses, remaining counts, team affiliations and injury designations retained from prior snapshot; not independently refreshed. Week 15 pairings not refreshed."
   ],
   "opponents": [
     {
