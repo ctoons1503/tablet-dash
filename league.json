@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T04:00:00Z",
+  "updated": "2026-12-15T04:24:14.159Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -241,7 +241,7 @@
   "scoreboard": [
     {
       "a": "TaKing Ws",
-      "ap": 150.5,
+      "ap": 150.3,
       "b": "THE TROOP",
       "bp": 204.58
     },
@@ -255,7 +255,7 @@
       "a": "Lemme see ur TDS",
       "ap": 206.94,
       "b": "JUST WIN BABY !!!",
-      "bp": 144.66
+      "bp": 145.76
     },
     {
       "a": "FTOWN BOOMS",
@@ -279,9 +279,9 @@
   "next": null,
   "events": [
     "MFAM1503 leads ALL IN 170.98 to 168.94. Yahoo has not marked it final.",
-    "Both Week 14 starting lineups have finished and reconcile to Yahoo totals.",
-    "Week 15 pairings were not returned by Yahoo.",
-    "Any prior injury designation shown is historical and was not refreshed."
+    "All six Week 14 matchup totals, standings, both starting lineups and MFAM1503 bench refreshed; starting lineup totals reconcile.",
+    "NFL game statuses, remaining counts, team affiliations and injury designations retained from prior snapshot; not independently refreshed.",
+    "Week 15 pairings not verified; standings clinched flags reflect confirmed Yahoo playoff qualification only."
   ],
   "opponents": [
     {
