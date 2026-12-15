@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T03:25:21.345Z",
+  "updated": "2026-12-15T03:30:00Z",
   "league": {
     "name": "King of the F",
     "week": 14,
@@ -255,7 +255,7 @@
       "a": "Lemme see ur TDS",
       "ap": 205.94,
       "b": "JUST WIN BABY !!!",
-      "bp": 135.26
+      "bp": 136.56
     },
     {
       "a": "FTOWN BOOMS",
@@ -278,11 +278,10 @@
   ],
   "next": null,
   "events": [
-    "MFAM1503 leads ALL IN 170.98 to 168.94.",
-    "Yahoo win probability 100%. Week 14 in_progress.",
-    "roster verified; sum 170.98 vs Yahoo 170.98.",
-    "opponents verified; sum 168.94 vs Yahoo 168.94.",
-    "Partial coverage: NFL game statuses, remaining counts, team affiliations and injury designations retained from prior snapshot; not independently refreshed. Week 15 pairings not refreshed."
+    "MFAM1503 leads ALL IN 170.98 to 168.94. Yahoo has not marked it final.",
+    "Both Week 14 starting lineups have finished and reconcile to Yahoo totals.",
+    "Week 15 pairings were not returned by Yahoo.",
+    "Any prior injury designation shown is historical and was not refreshed."
   ],
   "opponents": [
     {
